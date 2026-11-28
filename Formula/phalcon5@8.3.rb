@@ -8,8 +8,8 @@ class Phalcon5AT83 < AbstractPhpExtension
   init
   desc "Phalcon5 PHP extension"
   homepage "https://github.com/phalcon/cphalcon"
-  url "https://pecl.php.net/get/phalcon-5.23.0.tgz"
-  sha256 "34738f486ac6ade23b70c4b5b4d8292b5fda3b334ea119b6b35dbcfab24df50d"
+  url "https://pecl.php.net/get/phalcon-5.24.1.tgz"
+  sha256 "9f27d7655ec97d67aa1b7da708061cb3f64966e6cf2ae06fdc4cdc838f71b5c3"
   head "https://github.com/phalcon/cphalcon.git", branch: "master"
   license "BSD-3-Clause"
 
