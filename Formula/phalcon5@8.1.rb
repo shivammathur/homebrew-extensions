@@ -20,11 +20,12 @@ class Phalcon5AT81 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d89ace90fba2d26306d68dd9c424f785514485ad1cd6fee3857667955145451e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "79c7ae863b6b78ba883a144e5e16b1c8e06d776226e2fc07fbee5e922558c3de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "89d680a0c158d81d63f56e6afc48aa5374b4b0959193dd88f009afa6adb42b48"
-    sha256 cellar: :any,                 arm64_linux:       "744e4c9e5aa054f41b742d27bc010c4e2a86c945f9cfe8f441f5bc193074d5db"
-    sha256 cellar: :any,                 x86_64_linux:      "0b9859b858802fc4d5624cee75b1cb6b0b6c304ff88e79b86299dccc457ee841"
+    manifest_sha256 "b3c56a1b05e2f5dc6f5ec3c57df645c441a103a82ed56ffb6f74453573520366"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f9351d22e78121ba07636ea86e150a0b08929924621d1ec7c639c34af2d52f73"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc7306e4adcae366ad8a1cb38e62d234a2de0abe6eda509244b1da13a1099d7c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e4082e3d1449f94e5a7a3a5201d8ddc87563f115a74ef06b28fe44ade988bde1"
+    sha256 cellar: :any,                 arm64_linux:       "b9f0c9e21b6da9d2e8a8d7ac2f19c239caf43f60794f444ccdffddeeb435b46b"
+    sha256 cellar: :any,                 x86_64_linux:      "8005eeeb561d707ea50f9ac0cc137915d0658b713048f0c0ccade6826d3bfbf0"
   end
 
   depends_on "pcre"
