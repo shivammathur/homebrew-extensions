@@ -8,8 +8,8 @@ class GrpcAT74 < AbstractPhpExtension
   init
   desc "gRPC PHP extension"
   homepage "https://github.com/grpc/grpc"
-  url "https://pecl.php.net/get/grpc-1.85.4.tgz"
-  sha256 "eb584cbe54ff361a54a9c0628bb3273b141e7900f5a6d89a43f97137875d7cec"
+  url "https://pecl.php.net/get/grpc-1.86.0.tgz"
+  sha256 "7a77368c2d056779c53d7e3446f704ca05db508fc12abff9bdfb184267950717"
   head "https://github.com/grpc/grpc.git", branch: "master"
   license "Apache-2.0"
 
