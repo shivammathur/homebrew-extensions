@@ -63,13 +63,6 @@ ds@8.4
 ds@8.5
 ds@8.6
 ds@8.7
-event@5.6
-event@7.0
-event@7.1
-event@7.2
-event@7.3
-event@7.4
-event@8.0
 event@8.1
 event@8.2
 event@8.3
