@@ -20,8 +20,8 @@ class InterbaseAT85 < AbstractPhpExtension
   init
   desc "Interbase (Firebird) PHP extension"
   homepage "https://github.com/FirebirdSQL/php-firebird"
-  url "https://github.com/FirebirdSQL/php-firebird/archive/refs/tags/5.0.2.tar.gz"
-  sha256 "ca07a144d0ccb8f1a2773ad667de96c15882d42e4139397a028278112805fc00"
+  url "https://github.com/FirebirdSQL/php-firebird/archive/refs/tags/v6.1.1.tar.gz"
+  sha256 "e5c5ad44d997e8bfb8c983b487405c3f657f84f7c9cdf885ea050ffa9b59f777"
   license "PHP-3.01"
 
   livecheck do
@@ -32,12 +32,6 @@ class InterbaseAT85 < AbstractPhpExtension
   depends_on "shivammathur/extensions/firebird-client"
 
   def install
-    inreplace "ibase_query.c",
-      "case SQL_TIMESTAMP_TZ:\n\t\t\tchar timeZoneBuffer[40] = {0};",
-      "case SQL_TIMESTAMP_TZ: {\n\t\t\tchar timeZoneBuffer[40] = {0};"
-    inreplace "ibase_query.c",
-      "\t\t\tbreak;\n#endif\n\t\tcase SQL_DATE:",
-      "\t\t\tbreak;\n\t\t}\n#endif\n\t\tcase SQL_DATE:"
     fb_prefix = Utils::Path.formula_opt_prefix("shivammathur/extensions/firebird-client")
 
     args = %W[
