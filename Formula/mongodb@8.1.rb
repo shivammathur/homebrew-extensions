@@ -20,12 +20,12 @@ class MongodbAT81 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "c4a09ca4e97f26703e728f2d3b6e48b3443ac53ab7a37778db68bdcda2280ee9"
-    sha256 cellar: :any, arm64_golden_gate: "7ce51d477e5bd824aa7f9ed5afea910096b7a31dfdcff3abd64e6f8050f5cc93"
-    sha256 cellar: :any, arm64_tahoe:       "e77711f92b31c9ebe72e83b25c6b3b3ad8059f34e398c48f7463c16b8b623be9"
-    sha256 cellar: :any, arm64_sequoia:     "1820f5f18151eab3316b87721b4eeeb6a2b8ab2b72a07c546f0747e8f5e6b120"
-    sha256 cellar: :any, arm64_linux:       "0288689717b675087f531bb6180ac1561c82a902787caa6af25b59a062402fa4"
-    sha256 cellar: :any, x86_64_linux:      "fd866a7ba2161e7a23026d709a86efd8cd33883e031157930895f7d2fca50d58"
+    manifest_sha256 "f48cbc037cba5c3d3e0d3514230143dd38a24342de0fee7ca0ac715f0055d07f"
+    sha256 cellar: :any, arm64_golden_gate: "d52b205169a6a31998e7b4a6c0e7f9484beb152062490cfc01a76fa48938345c"
+    sha256 cellar: :any, arm64_tahoe:       "b767a83eac18e70a1311dc9b185b1b090bcb1871b8262036e94f034d6bb3c20e"
+    sha256 cellar: :any, arm64_sequoia:     "e8f8a5113518af49296a5bf8cdb3d810c4407b63f26a76f3a10b1f9a706bda9f"
+    sha256 cellar: :any, arm64_linux:       "b8e0d01d055dfc41f42e0f973649ba740a9c60e609f5e9dffb4448f24d9ff512"
+    sha256 cellar: :any, x86_64_linux:      "20b33e4d1d6560514ce365c47771a68676a827fa6cf89b6ae93d795cf85e47b7"
   end
 
   depends_on "cyrus-sasl"
