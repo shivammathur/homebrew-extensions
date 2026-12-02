@@ -8,8 +8,8 @@ class Mongodb1AT85 < AbstractPhpExtension
   init
   desc "Mongodb PHP extension"
   homepage "https://github.com/mongodb/mongo-php-driver"
-  url "https://pecl.php.net/get/mongodb-1.21.15.tgz"
-  sha256 "97772e6a0f2019eff7856522464e4432984f4fec470eaae14b807d70809b477c"
+  url "https://pecl.php.net/get/mongodb-1.21.16.tgz"
+  sha256 "ba40134364deb6e3b55ec5b0453589d5c6eb31217bb87f33c00380d053aecb2e"
   head "https://github.com/mongodb/mongo-php-driver.git", branch: "v1.21"
   license "Apache-2.0"
 
