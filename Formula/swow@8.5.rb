@@ -8,8 +8,8 @@ class SwowAT85 < AbstractPhpExtension
   init
   desc "Concurrent coroutine network communication engine"
   homepage "https://github.com/swow/swow"
-  url "https://github.com/swow/swow/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "f8c702170e1f1deb9716e4fb86f69d9c07e3d73958ae2d79544a234443ade651"
+  url "https://github.com/swow/swow/archive/refs/tags/v2.2.0.tar.gz"
+  sha256 "c21deb88a9f6d9e75940dc9d853d5bd58c8c8d00d0f0f8e590f513755f8f9f02"
   head "https://github.com/swow/swow.git", branch: "develop"
   license "Apache-2.0"
 
