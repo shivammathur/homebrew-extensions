@@ -17,11 +17,12 @@ class GeosAT74 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "c842c5ba2d67d5cea113e282523d254525e1c5b25adf4ec12b1486fe00efaea4"
-    sha256 cellar: :any, arm64_tahoe:       "3e61524594b6b1291de2a2369cadaeeea79b236f358d8b8bfb74a64244fb3d58"
-    sha256 cellar: :any, arm64_sequoia:     "7646c44041cf91316a5aeb4b4dad1aa60ac754b4c02ee890fecab7734857ecda"
-    sha256 cellar: :any, arm64_linux:       "3e77f3ccafffd2c270fdcff9e0d732b81058be6964e31f39517b36c33c603cd3"
-    sha256 cellar: :any, x86_64_linux:      "262255bf029dcb8248d3506bfaa71f118892729bc3f1acd82186036b3e4d71d2"
+    manifest_sha256 "1c3ef01f02775639222e64e5d64e43e5e9fb0797edc6f0657abcc556d247764a"
+    sha256 cellar: :any, arm64_golden_gate: "3687205927023eaf555e54542e052bc39abf9ed2e4571a46fa266591305095d8"
+    sha256 cellar: :any, arm64_tahoe:       "e5b090e0589072fb23d473d622ce394b75ccb797bd0c367121525879befccb0b"
+    sha256 cellar: :any, arm64_sequoia:     "f6feaa6101a0c30afd99d9f894c5addfbb587aec0bd22a8ea0cf5ff795230fd0"
+    sha256 cellar: :any, arm64_linux:       "06d0aa1bffdcea3722c0895ab6e7b6cff7788189878dcdd78678ed0762a0423b"
+    sha256 cellar: :any, x86_64_linux:      "aef79c701752da93377ec25c07181d5766f5f0837722f1011768657f2d91ed83"
   end
 
   depends_on "geos"
