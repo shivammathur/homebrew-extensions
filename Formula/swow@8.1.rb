@@ -36,6 +36,8 @@ class SwowAT81 < AbstractPhpExtension
   conflicts_with "swoole@8.1", because: "both provide swoole-like coroutine functionality"
 
   def install
+    # PHP exposed the socket read modes in its installed headers starting with 8.2.
+    ENV.append "CPPFLAGS", "-DPHP_NORMAL_READ=1 -DPHP_BINARY_READ=2"
     args = %w[
       --enable-swow
       --enable-swow-ssl
