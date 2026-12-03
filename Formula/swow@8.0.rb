@@ -36,6 +36,8 @@ class SwowAT80 < AbstractPhpExtension
   conflicts_with "swoole@8.0", because: "both provide swoole-like coroutine functionality"
 
   def install
+    # PHP exposed the socket read modes in its installed headers starting with 8.2.
+    ENV.append "CPPFLAGS", "-DPHP_NORMAL_READ=1 -DPHP_BINARY_READ=2"
     args = %w[
       --enable-swow
       --enable-swow-ssl
@@ -46,6 +48,13 @@ class SwowAT80 < AbstractPhpExtension
     inreplace %w[src/swow_stream.c src/swow_ssl.c],
               /ZSTR_INIT_LITERAL\(("[^"]*"),/, 'zend_string_init(ZEND_STRL(\1),'
     inreplace "src/swow_closure.c", "ZEND_BIND_EXPLICIT | ", ""
+    # Io\Poll and Time\Duration require PHP 8.1.
+    inreplace "config.m4", /^ +swow_(?:iopoll|time_duration)\.c \\\n/, ""
+    inreplace "src/swow_main.c" do |s|
+      s.gsub!(/^ +swow_(?:iopoll|time_duration)_(?:module|runtime)_(?:init|shutdown),\n/, "")
+      s.gsub!(/^STD_ZEND_INI_BOOLEAN\("swow\.async_iopoll".*\n/, "")
+    end
+    inreplace "src/swow_sockets.c", "PHP_IS_TRANSIENT_ERROR(errno)", "(errno == EAGAIN || errno == EWOULDBLOCK)"
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
     system "make"
