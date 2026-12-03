@@ -28,11 +28,6 @@ class GeosAT86 < AbstractPhpExtension
 
   def install
     inreplace "php_geos.h", '#define PHP_GEOS_VERSION "0.0"', "#define PHP_GEOS_VERSION \"#{version}\""
-    # PHP 8.6 removed these aliases.
-    inreplace "geos.c" do |s|
-      s.gsub! "zval_dtor", "zval_ptr_dtor_nogc"
-      s.gsub! "XtOffsetOf", "offsetof"
-    end
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, "--enable-geos",
                           "--with-geos-config=#{Utils::Path.formula_opt_bin("geos")}/geos-config"
