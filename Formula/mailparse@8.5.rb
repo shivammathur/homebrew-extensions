@@ -20,12 +20,12 @@ class MailparseAT85 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "3a8ee170ca6d47993d2ae82cfcd29af419e3ff96cd035863eca9410ee240490d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bdc53b1da8448f24cb700956d8b959af5f9d7562521ea355f98ddeb25c8d7322"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "96d632972b454dfe5aa446feb7cd2376b01941dc200a9b9654dfb8c0d2cb8c04"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "20a0ca6b44a8b7917f5498bc5ae9e57343a8818cc080ff2dcad50e51814123ed"
-    sha256 cellar: :any,                 arm64_linux:       "78ce836f9244867ecb78ac5d878aabc9b0ee2e69f31289c944d05b2af5d61a55"
-    sha256 cellar: :any,                 x86_64_linux:      "83b3830e0a53790799a689258897fa60146f65bfcaa50e14159727abe26ed8a0"
+    manifest_sha256 "6f2bd49c59ef13758027d0d465f646e3e1d16e73b7ab7add7546ca88fa271b63"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ba16ef2922b745977cf9438bedd52e2cdd1327ec00406c94de4949f19408260b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d5c6870811d9df75ebc29cf21bc4931bc75a2bc8881618d33f930ba3237a435b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "943429c7f68969e44079720343b09e5821ead15c355f5058384d5e068ed47d3d"
+    sha256 cellar: :any,                 arm64_linux:       "186b9a2bfb6012fa4e09afad6d31aa0dd9d01d3c8ee2ffa7f8dc38737918297a"
+    sha256 cellar: :any,                 x86_64_linux:      "cc3371bd6f84473a158a5804f9f063efbd1fa6b747b2b4d718a6548b163150a7"
   end
 
   def install
