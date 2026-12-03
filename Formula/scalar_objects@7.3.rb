@@ -20,13 +20,13 @@ class ScalarObjectsAT73 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2a441c4d4b76f83d7e2e720fedb5ea918d11fe1ca1d9cf0bb00cbd32dbad88f8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2debe07ef484a881b0f42ba338ec2c2bcf035c3dd4be67cbf4f4af211a04904f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "126920e0f0c8c6425d77807d757f43813aa58bd05db166e83de78c0e9a2c8efd"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "e176bf395ca9248e29d404080610f82cd3d162a150f119839859ed6690745498"
-    sha256 cellar: :any_skip_relocation, sonoma:            "3f753e58c919353abcd1c4afb5ad84a687536a8bb9bf362ae0944f0ae5450ef1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9b3a7d4d0420dce90601e0ad0db775897a15e6db23515f1d1bc6e6a638be02f7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "55d457dc6494d4d8e2d1f7b1c2cf7818ad6e2da615d84903525f19064ca7c0d1"
+    rebuild 1
+    manifest_sha256 "336927ca6bc57360ad96de7cdef4490137168fe91c1cc89bdf4d75dd23057eb2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6609f546b0206b91c87c80ca6dd70ac2a37530763388ec6bfba888cc6b9ef0a6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bcdc10bd5c353effe5fba7659cd9df87ca651304d0e0e729cbc82cc30e14574f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5f88af9b60e02bca9a06bc32abf88d2bd21ac82d3187dbc3fb96d3ef9da4d055"
+    sha256 cellar: :any,                 arm64_linux:       "669ba385e0338a0ccc96f903104bf404f5bfcbbf9ec4022f1c2383d54a4b9e81"
+    sha256 cellar: :any,                 x86_64_linux:      "8a52b7fca85f85cde4d30669cb9aa52520f106d96705d10b4fd499320c7bc40e"
   end
 
   def install
