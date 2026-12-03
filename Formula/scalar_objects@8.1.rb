@@ -8,8 +8,8 @@ class ScalarObjectsAT81 < AbstractPhpExtension
   init
   desc "Scalar objects PHP extension"
   homepage "https://github.com/nikic/scalar_objects"
-  url "https://github.com/nikic/scalar_objects/archive/86dbcc0c939732faac93e3c5ea233205df142bf0.tar.gz"
-  sha256 "a0f621772b37a9d15326f40cc9a28051504d9432ba089a734c1803f8081b0b39"
+  url "https://github.com/nikic/scalar_objects/archive/302be84dad9f95ea439ab5163e61a31fc190eb88.tar.gz"
+  sha256 "f460b0f34d3e487f12b38323fa7a312330ca5a799f9df69c34e7e4bd535f834a"
   version "86dbcc0c939732faac93e3c5ea233205df142bf0"
   head "https://github.com/nikic/scalar_objects.git", branch: "master"
   license "MIT"
