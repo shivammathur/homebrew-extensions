@@ -8,8 +8,8 @@ class SwooleAT82 < AbstractPhpExtension
   init
   desc "Swoole PHP extension"
   homepage "https://github.com/swoole/swoole-src"
-  url "https://github.com/swoole/swoole-src/archive/v6.3.0.tar.gz"
-  sha256 "61f477f6c4515b8b85a9e353cc68298a210521d064e37e734d24a13e68c9a579"
+  url "https://github.com/swoole/swoole-src/archive/v6.3.1.tar.gz"
+  sha256 "2d510e728789fd98d55b38ee71506c9a58c0b17bd125854f04939d1275cfdf81"
   head "https://github.com/swoole/swoole-src.git", branch: "master"
   license "Apache-2.0"
 
