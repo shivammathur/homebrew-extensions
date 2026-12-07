@@ -20,12 +20,12 @@ class SwooleAT82 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "ee8e43735bc520506c57731b0d794ff3e17d0bdb4be521ebaaf237e44af0320d"
-    sha256 cellar: :any, arm64_golden_gate: "ce3fb27e2a668530d701f542dae18c69febc0ba3ea57a2be05b57414e681edc0"
-    sha256 cellar: :any, arm64_tahoe:       "46920a890c11a9445abe36a728edf7b17100c4af73293c38fa0b78a866a6fa64"
-    sha256 cellar: :any, arm64_sequoia:     "a12bbb0fc400fc546e5bee4f9d701214dd4aaa66970ddd0b5297cbffb7d36c59"
-    sha256 cellar: :any, arm64_linux:       "605cbe2970e90d836cffe32707fdd387a48d9c153997265735de27ed2a8e0bfc"
-    sha256 cellar: :any, x86_64_linux:      "74476fe75a472ab40b1ce39239491a565f771d11615ef92dba993db14c17d9a0"
+    manifest_sha256 "2832f9e9c4defe1baf1ef4fe9c6d4995e4e781a1c13202ea73182d34041d89ce"
+    sha256 cellar: :any, arm64_golden_gate: "362332beceb174eece935e22c968cb42edc1bc7fb62d25fd03ffa36a81f8e453"
+    sha256 cellar: :any, arm64_tahoe:       "47357aa2e2b9142b0c49f72721baf1173ebfd99480cc106c5fd3a6db91a728b0"
+    sha256 cellar: :any, arm64_sequoia:     "91ed5cb907a8697ff7997b931cdad87f051ee3dcce90426c356be4bb350c9378"
+    sha256 cellar: :any, arm64_linux:       "b7eb1f365423c463a49b65b3035ae21cecb29b73a8c8849d36c15a09dcd4a7c2"
+    sha256 cellar: :any, x86_64_linux:      "09f4a99f641f683f0a9acaec418704e5c43985440f9277b7a6d4fcb20191ed80"
   end
 
   depends_on "brotli"
