@@ -8,8 +8,8 @@ class ProtobufAT84 < AbstractPhpExtension
   init
   desc "Protobuf PHP extension"
   homepage "https://github.com/protocolbuffers/protobuf"
-  url "https://pecl.php.net/get/protobuf-5.36.2.tgz"
-  sha256 "f0a17c67de29df0fb0e5215a381df9b155125e1ace6252dd617bf16b4194dd5b"
+  url "https://pecl.php.net/get/protobuf-5.37.0.tgz"
+  sha256 "e22f2710dd60bbdf0083d19ce7e377e22ed0bb6f720a2f688e4e94ab2cfed032"
   head "https://github.com/protocolbuffers/protobuf.git", branch: "main"
   license "BSD-3-Clause"
 
