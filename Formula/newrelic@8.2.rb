@@ -20,11 +20,12 @@ class NewrelicAT82 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "c8bdfdc833f7d3e49792982248cc1ca8bb194da8ed3c178e0eec10a7a65a4dca"
-    sha256 cellar: :any, arm64_tahoe:       "e2ab4760451c7bdd9e36a36aa26542ad1b23ec6d5cfd634b39b81760426d3ef6"
-    sha256 cellar: :any, arm64_sequoia:     "5999d9fa3205c557b95714b0ecdf3fb3e45fd278d6fcfbe77783421c2b2effab"
-    sha256 cellar: :any, arm64_linux:       "a76b3dd6f56d4a13b338416604a3da62f144df19beffb859dce0159df5f0ce4f"
-    sha256 cellar: :any, x86_64_linux:      "dff8b293772ccdb4a3de289352e5c96e15ea1f86f201ee6cdc92e12fde4c4321"
+    manifest_sha256 "d7cd17d0f941181648efd23fa5f8569c43bcb041748f17dc48032440b4e3716a"
+    sha256 cellar: :any, arm64_golden_gate: "a641a5afe25e80ff39c128c6a44c538f6881dd4e8cdb9f34c0caf997d903d847"
+    sha256 cellar: :any, arm64_tahoe:       "618c03d766259c91f52bfe7b1d9cc925b100c8097fb0533437ec3be85d7c4270"
+    sha256 cellar: :any, arm64_sequoia:     "d21435b91d592459f406c5c493d9f8eab3dc375fa2022df60db095a3c539f399"
+    sha256 cellar: :any, arm64_linux:       "03d9805df23eb16922837c582933ae6b61becdeed92bd5608566ee2c9b0eb4e6"
+    sha256 cellar: :any, x86_64_linux:      "62bc3089b8da9895f1d291d33407d404d6bfe63aa1a345e5564000c3d6ca0943"
   end
 
   # for pcre_compile
