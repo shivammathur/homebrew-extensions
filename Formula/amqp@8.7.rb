@@ -35,16 +35,12 @@ class AmqpAT87 < AbstractPhpExtension
       --with-amqp=shared
       --with-librabbitmq-dir=#{Utils::Path.formula_opt_prefix("rabbitmq-c")}
     ]
-    inreplace %w[
-      amqp_channel.c
-      amqp_connection.c
-      php_amqp.h
-    ], "XtOffsetOf", "offsetof"
     # PHP 8.7 removed ZEND_RETURN_VALUE; arginfo uses 0 for return-by-value.
     inreplace %w[
       amqp_basic_properties.c
       amqp_channel.c
       amqp_connection.c
+      amqp_connection_io.c
       amqp_decimal.c
       amqp_envelope.c
       amqp_exchange.c
@@ -52,15 +48,6 @@ class AmqpAT87 < AbstractPhpExtension
       amqp_timestamp.c
       amqp_value.c
     ], "ZEND_RETURN_VALUE", "0"
-    %w[amqp_channel.c amqp_connection.c amqp_queue.c].each do |f|
-      contents = File.read(f)
-      inreplace f do |s|
-        s.gsub! "INI_FLT(", "zend_ini_double_literal(" if contents.include?("INI_FLT(")
-        s.gsub! "INI_INT(", "zend_ini_long_literal(" if contents.include?("INI_INT(")
-        s.gsub! "INI_STR(", "zend_ini_string_literal(" if contents.include?("INI_STR(")
-      end
-    end
-    patch_spl_symbols
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
     system "make"
