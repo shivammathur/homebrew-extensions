@@ -17,13 +17,13 @@ class PdoFirebirdAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    rebuild 3
-    manifest_sha256 "d50090d0e7f5aa280397a706288288ab2b70629fbf97dcb4d30ff0e7dc3dc5f0"
-    sha256 cellar: :any, arm64_golden_gate: "dda517a46c74cd12944fbead268e252487551fff2e5cbe1dd22a4cd6b0aa53ef"
-    sha256 cellar: :any, arm64_tahoe:       "5ccabe3ce3f1d90a0d4c70e691981ac681a17d9a9c08f1fb61dfe9fb29eb2be8"
-    sha256 cellar: :any, arm64_sequoia:     "28ee09ca487a479ab8c31304b8425f3a11621d03f38e898da604dcb4e4e673e3"
-    sha256 cellar: :any, arm64_linux:       "a7f2785d13364ca6fc2c3358d0a1215634ae1347634114083e283c65226d672a"
-    sha256 cellar: :any, x86_64_linux:      "a046562cc2792da842a2093d7f8021c82f9e70aa3886b4f96f55f6567093fe21"
+    rebuild 4
+    manifest_sha256 "b1e847605c1a4dcccd1f8aeda4536bb34eddc05b65ac55dac824b1fadda64a5e"
+    sha256 cellar: :any, arm64_golden_gate: "9ddc3226257a3ff7247942420ea82c44e356345c1f3eab915eb0933c0fa1e483"
+    sha256 cellar: :any, arm64_tahoe:       "21edaa799ab4867afd362de8847e0e232f43a78f30006bca051a3789b9cdf1d4"
+    sha256 cellar: :any, arm64_sequoia:     "dfa720527de65b831425ce55df2c1bd96495bebb5c76b265a4d949fc7643abb9"
+    sha256 cellar: :any, arm64_linux:       "f7c5072e0509c96fea2d6caad12215e834f19d72fbefb10bd632fed3a497a38a"
+    sha256 cellar: :any, x86_64_linux:      "b520ca8841fb730b3d1ca1b9f03f05ad98e5a75421c8156be3b611e2ab433cc7"
   end
 
   depends_on "shivammathur/extensions/firebird-client"
