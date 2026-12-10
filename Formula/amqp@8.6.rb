@@ -34,20 +34,6 @@ class AmqpAT86 < AbstractPhpExtension
       --with-amqp=shared
       --with-librabbitmq-dir=#{Utils::Path.formula_opt_prefix("rabbitmq-c")}
     ]
-    inreplace %w[
-      amqp_channel.c
-      amqp_connection.c
-      php_amqp.h
-    ], "XtOffsetOf", "offsetof"
-    %w[amqp_channel.c amqp_connection.c amqp_queue.c].each do |f|
-      contents = File.read(f)
-      inreplace f do |s|
-        s.gsub! "INI_FLT(", "zend_ini_double_literal(" if contents.include?("INI_FLT(")
-        s.gsub! "INI_INT(", "zend_ini_long_literal(" if contents.include?("INI_INT(")
-        s.gsub! "INI_STR(", "zend_ini_string_literal(" if contents.include?("INI_STR(")
-      end
-    end
-    patch_spl_symbols
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
     system "make"
