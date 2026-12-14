@@ -10,6 +10,7 @@ class Mongodb1AT84 < AbstractPhpExtension
   homepage "https://github.com/mongodb/mongo-php-driver"
   url "https://pecl.php.net/get/mongodb-1.21.16.tgz"
   sha256 "ba40134364deb6e3b55ec5b0453589d5c6eb31217bb87f33c00380d053aecb2e"
+  revision 1
   head "https://github.com/mongodb/mongo-php-driver.git", branch: "v1.21"
   license "Apache-2.0"
 
@@ -29,7 +30,7 @@ class Mongodb1AT84 < AbstractPhpExtension
   end
 
   depends_on "cyrus-sasl"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "openssl@4"
   depends_on "snappy"
   depends_on "zlib"
