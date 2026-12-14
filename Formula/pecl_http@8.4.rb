@@ -10,7 +10,7 @@ class PeclHttpAT84 < AbstractPhpExtension
   homepage "https://github.com/m6w6/ext-http"
   url "https://pecl.php.net/get/pecl_http-4.3.1.tgz"
   sha256 "1512dc02fea2356c4df50113e00943b0b7fc99bb22d34d9f624b4662f1dad263"
-  revision 3
+  revision 4
   head "https://github.com/m6w6/ext-http.git", branch: "master"
   license "BSD-2-Clause"
 
@@ -30,7 +30,7 @@ class PeclHttpAT84 < AbstractPhpExtension
 
   depends_on "brotli"
   depends_on "curl"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "libevent"
   depends_on "libidn2"
   depends_on "openssl@4"
@@ -42,7 +42,7 @@ class PeclHttpAT84 < AbstractPhpExtension
   def install
     args = %W[
       --with-http
-      --with-http-libicu-dir=#{Utils::Path.formula_opt_prefix("icu4c")}
+      --with-http-libicu-dir=#{Utils::Path.formula_opt_prefix("icu4c@79")}
       --with-http-zlib-dir=#{Utils::Path.formula_opt_prefix("zlib")}
     ]
     extra_includes = %W[
