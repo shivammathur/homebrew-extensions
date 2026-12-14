@@ -12,6 +12,7 @@ class FirebirdClient < Formula
   # 1. https://firebirdsql.org/en/interbase-public-license
   # 2. https://www.firebirdsql.org/en/initial-developer-s-public-license-version-1-0/
   license "Interbase-1.0"
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -35,13 +36,13 @@ class FirebirdClient < Formula
   depends_on "libtool" => :build
   depends_on "pkgconf" => :build
   depends_on "boost"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "libedit"
   depends_on "libtomcrypt"
   depends_on "libtommath"
 
   def install
-    icu_prefix = formula_opt_prefix("icu4c@78")
+    icu_prefix = formula_opt_prefix("icu4c@79")
     tommath_prefix = formula_opt_prefix("libtommath")
     tomcrypt_prefix = formula_opt_prefix("libtomcrypt")
     fb_build_lib = buildpath/"gen/Release/firebird/lib"
