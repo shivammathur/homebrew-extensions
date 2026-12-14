@@ -12,7 +12,7 @@ class PeclHttpAT73 < AbstractPhpExtension
   sha256 "9194524be3997328b6788ef37e37485253e03eadc4bf51abd740358d03d2f536"
   head "https://github.com/m6w6/ext-http.git", branch: "master"
   license "BSD-2-Clause"
-  revision 5
+  revision 6
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
@@ -25,7 +25,7 @@ class PeclHttpAT73 < AbstractPhpExtension
 
   depends_on "brotli"
   depends_on "curl"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "libevent"
   depends_on "libidn2"
   depends_on "openssl@4"
@@ -38,7 +38,7 @@ class PeclHttpAT73 < AbstractPhpExtension
   def install
     args = %W[
       --with-http
-      --with-http-libicu-dir=#{Utils::Path.formula_opt_prefix("icu4c")}
+      --with-http-libicu-dir=#{Utils::Path.formula_opt_prefix("icu4c@79")}
       --with-http-zlib-dir=#{Utils::Path.formula_opt_prefix("zlib")}
     ]
     extra_includes = %W[
