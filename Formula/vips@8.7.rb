@@ -21,11 +21,12 @@ class VipsAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "411a486c833ce491ce4c003ff5b22487452b9c749c17ca4f60c364d739672c0e"
-    sha256 cellar: :any, arm64_tahoe:       "38ddf82ac785b106ae161bb9a12ac4d849116c352a83cf6a4e768d932adff5d6"
-    sha256 cellar: :any, arm64_sequoia:     "fd68042c3c67042ab19e9ca27e145f8d60cde794c96da9e5a6ef671f5fec25f7"
-    sha256 cellar: :any, arm64_linux:       "839520b25c32c24be1d26dda3c46ce4f1df1bd84be617627070db9fe62bc0e87"
-    sha256 cellar: :any, x86_64_linux:      "11d3f095ea9c2f5a173d16c5056c3a1d533346006368b8384f6db03e1ee7feab"
+    manifest_sha256 "3d04ea15b93706f6eddc65e0145ff707c2bc7e15fc2105a4bd03d411c0fbb78e"
+    sha256 cellar: :any, arm64_golden_gate: "cf180bbeae08eece16528a1bb6d900da4331967691253d2873bae69f9e7d2298"
+    sha256 cellar: :any, arm64_tahoe:       "dd9692bd4b9f6bd2d65c4081cc39d9988ef10a44b4bf22b08b55e314ee861617"
+    sha256 cellar: :any, arm64_sequoia:     "056d0b204f3112fe68c599042bad38e6763a11083d54c4acdba754f6af96c9a8"
+    sha256 cellar: :any, arm64_linux:       "5fda0a1143a1a371e8cca013e267fead5ffe2b179db0abd9c4b9b5066ea533e8"
+    sha256 cellar: :any, x86_64_linux:      "5ab32e7c1425630e7fc53838df98200f2acb3f10a59a337b82963653e2f18962"
   end
 
   depends_on "gettext"
