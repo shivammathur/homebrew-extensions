@@ -10,7 +10,7 @@ class VipsAT87 < AbstractPhpExtension
   homepage "https://github.com/libvips/php-vips-ext"
   url "https://pecl.php.net/get/vips-1.0.13.tgz"
   sha256 "4e655843e5ee8150c927c10853dfa0d2a3b924bc2453ed8fb5e5a2a90e686f8f"
-  revision 2
+  revision 3
   head "https://github.com/libvips/php-vips-ext.git", branch: "master"
   license "MIT"
 
@@ -36,8 +36,9 @@ class VipsAT87 < AbstractPhpExtension
     args = %W[
       --with-vips=#{Utils::Path.formula_opt_prefix("vips")}
     ]
-    Dir.chdir "vips-#{version}"
+    Dir.chdir "vips-#{version}" if stable?
     inreplace "vips.c" do |s|
+      s.gsub! "vips_snprintf", "g_snprintf" if stable?
       s.gsub! "zval_dtor", "zval_ptr_dtor_nogc"
       s.gsub! "WRONG_PARAM_COUNT;", "zend_wrong_param_count(); RETURN_THROWS();"
       s.gsub! "zend_parse_parameter(0, call->argc - 1, &call->argv[call->argc - 1],\n" \
@@ -55,5 +56,9 @@ class VipsAT87 < AbstractPhpExtension
     prefix.install "modules/#{extension}.so"
     write_config_file
     add_include_files
+  end
+
+  test do
+    assert_match "Vips library version", shell_output("#{formula_opt_bin(php_formula)}/php --ri vips")
   end
 end
