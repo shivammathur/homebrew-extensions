@@ -8,8 +8,8 @@ class PdoFirebirdAT83 < AbstractPhpExtension
   init
   desc "PDO Firebird PHP extension"
   homepage "https://github.com/php/php-src"
-  url "https://www.php.net/distributions/php-8.3.37.tar.xz"
-  sha256 "0237af84478b7a7649d3964153f1b8653d622550b846f56d63062de683fb86bb"
+  url "https://www.php.net/distributions/php-8.3.38.tar.xz"
+  sha256 "c66ae4a604629c44af9a702a60961053cbc989c3b1796c5d8f525a5a8f0ea415"
   head "https://github.com/php/php-src.git", branch: "PHP-8.3"
   license "PHP-3.01"
 
