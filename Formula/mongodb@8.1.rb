@@ -16,7 +16,8 @@ class MongodbAT81 < AbstractPhpExtension
 
   livecheck do
     url "https://pecl.php.net/rest/r/mongodb/allreleases.xml"
-    regex(/<v>(\d+\.\d+\.\d+(?:\.\d+)?)(?=<)/i)
+    # MongoDB 2.6.0 and later require PHP 8.2 or newer.
+    regex(/<v>(2\.5\.\d+)(?=<)/i)
   end
 
   bottle do
