@@ -8,9 +8,9 @@ class PdoFirebirdAT87 < AbstractPhpExtension
   init
   desc "PDO Firebird PHP extension"
   homepage "https://github.com/php/php-src"
-  url "https://github.com/php/php-src/archive/f549e5bbc6fc3c0d6922e18d55bb3fb8c20e6db7.tar.gz?commit=f549e5bbc6fc3c0d6922e18d55bb3fb8c20e6db7"
+  url "https://github.com/php/php-src/archive/c4200cbe7d24a45363b69baaf9f888cb2c7e8e62.tar.gz?commit=c4200cbe7d24a45363b69baaf9f888cb2c7e8e62"
   version "8.7.0"
-  sha256 "895613390390fcc7c6f6effce4017008360de9ea191bf4af940584dd4f43889a"
+  sha256 "45d679113622ccfc9b725bcdf14eb5ff0d37064424a6846800f81713d38f785c"
   revision 2
   head "https://github.com/php/php-src.git", branch: "master"
   license "PHP-3.01"
