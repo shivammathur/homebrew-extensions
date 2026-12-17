@@ -9,9 +9,9 @@ class GeosAT86 < AbstractPhpExtension
   desc "GEOS PHP extension"
   homepage "https://gitea.osgeo.org/geos/php-geos"
   url "https://gitea.osgeo.org/geos/php-geos/archive/e2acd11f404e8b2e589857d1e45dd0637383759f.tar.gz"
-  sha256 "e1cf1a907f926c6caeea3b0ae8753d079cb17bff7b5d0b9e913b697234a8a661"
+  sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   version "1.0.0"
-  revision 3
+  revision 4
   head "https://gitea.osgeo.org/geos/php-geos.git", branch: "master"
   license all_of: ["LGPL-2.1-or-later", "MIT"]
 
