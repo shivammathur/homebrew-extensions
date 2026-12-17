@@ -21,9 +21,16 @@ fetch() {
   REPO="$(grep '^  homepage' < ./Formula/"$VERSION".rb | cut -d\" -f 2)"
   sudo cp "Formula/$VERSION.rb" "/tmp/$VERSION.rb"
   if needs_commit_update; then
-    sudo chmod a+x .github/scripts/update.sh && bash .github/scripts/update.sh "$EXTENSION" "$VERSION" "$REPO"
+    set -eo pipefail
+    sudo chmod a+x .github/scripts/update.sh
+    bash -eo pipefail .github/scripts/update.sh "$EXTENSION" "$VERSION" "$REPO"
     url=$(grep '^  url' < ./Formula/"$VERSION".rb | cut -d\" -f 2)
-    checksum=$(curl -sSL "$url" | shasum -a 256 | cut -d' ' -f 1)
+    archive=$(mktemp)
+    trap 'rm -f "$archive"' EXIT
+    curl -fsSL "$url" -o "$archive"
+    [[ -s "$archive" ]]
+    tar -tf "$archive" > /dev/null
+    checksum=$(shasum -a 256 "$archive" | cut -d' ' -f 1)
     sed -i.bak "s/^  sha256.*/  sha256 \"$checksum\"/g" ./Formula/"$VERSION".rb
     rm -f ./Formula/"$VERSION".rb.bak
   fi

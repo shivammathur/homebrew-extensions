@@ -7,7 +7,7 @@ for formula in ./Formula/"$EXTENSION"@*.rb; do
   export VERSION
   git checkout "$GITHUB_DEFAULT_BRANCH" || true
   git checkout -b "$BRANCH"
-  bash .github/scripts/edit.sh
+  bash .github/scripts/edit.sh || exit 1
   if ! git diff --exit-code; then
     git add "$formula"
     git commit -m "Update $VERSION"
