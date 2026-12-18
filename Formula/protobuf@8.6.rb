@@ -20,12 +20,12 @@ class ProtobufAT86 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "9053bb0b5303f9bceeaca4ed082d06d832b72202d85fc4e31bf450ff6384c4e8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3c7ee857c1cc124a20bef6c9b97524b484965c6bdfd73712b31fb01bf0853c61"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d156f2bd7c03bae197a5473a47215a0a63612e6354515a6b07385c6600c59856"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "69c3f1f252d6be1bf793edc55f02f42ace2835b28974b2c58b34f0e06154d7d8"
-    sha256 cellar: :any,                 arm64_linux:       "5bd2201f02297c85f168700ef0b6507ce2f661013e70557082948b8ab25e7769"
-    sha256 cellar: :any,                 x86_64_linux:      "f85163f5b97e295f32248c5d443bba4616c04635062497e73c23d387c61aed11"
+    manifest_sha256 "351940a0097b61ffc08d5ff6c62c81fa948b0c0238470d0ac8e9e7031fff5615"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d6678ac30bc8117f963e13398c0b02faf0ba85b85819e18eca1bb547eca4e75c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "37bb87a5b585d3ddf6f1023545c3f7d2e40396d6df3961c86d04147cc41e3c17"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3d994549f812ea1a328082cba0b09dbbe91727a772a64c4f1e68d693cbde9b67"
+    sha256 cellar: :any,                 arm64_linux:       "4b7640df66ec4b10dd87c1c0ade5834ac324d04fd124d9facecc0c415540e36c"
+    sha256 cellar: :any,                 x86_64_linux:      "5c3a64c7b6b0e30421c34468ac634da39caea6c9a90564be05d0b031508da8fe"
   end
 
   def install
