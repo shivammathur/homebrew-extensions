@@ -8,8 +8,8 @@ class ApcuAT85 < AbstractPhpExtension
   init
   desc "Apcu PHP extension"
   homepage "https://github.com/krakjoe/apcu"
-  url "https://pecl.php.net/get/apcu-5.1.28.tgz"
-  sha256 "ca9c1820810a168786f8048a4c3f8c9e3fd941407ad1553259fb2e30b5f057bf"
+  url "https://pecl.php.net/get/apcu-5.2.0.tgz"
+  sha256 "3ee4330c8405c30f2befa8af0824d634cd8a08abf0393f999a56d2e44069281b"
   head "https://github.com/krakjoe/apcu.git", branch: "master"
   license "PHP-3.01"
 
