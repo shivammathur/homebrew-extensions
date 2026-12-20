@@ -30,6 +30,8 @@ class ApcuAT87 < AbstractPhpExtension
 
   def install
     Dir.chdir "apcu-#{version}"
+    # PHP 8.7 removed Zend Signals and its interruption macros.
+    inreplace %w[apc_lock.c apc_lock.h apc_mutex.c], /HANDLE_(?:UN)?BLOCK_INTERRUPTIONS\(\);/, ""
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, "--enable-apcu"
     system "make"
