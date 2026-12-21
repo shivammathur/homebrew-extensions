@@ -8,8 +8,8 @@ class MailparseAT87 < AbstractPhpExtension
   init
   desc "Mailparse PHP extension"
   homepage "https://github.com/php/pecl-mail-mailparse"
-  url "https://pecl.php.net/get/mailparse-3.2.2.tgz"
-  sha256 "3d7219423e72e01bc525b2b3307724ebf5820aba642a122cbd4876f50c1db073"
+  url "https://pecl.php.net/get/mailparse-3.2.3.tgz"
+  sha256 "abd4264cea71c6c3cf317f30415760e7648542d440087528105c53c41c09679b"
   head "https://github.com/php/pecl-mail-mailparse.git", branch: "master"
   license "PHP-3.01"
 
