@@ -39,65 +39,6 @@ class PhpredisAT86 < AbstractPhpExtension
       headers = Dir["#{Utils::Path.formula_opt_include("#{e}@8.6")}/**/*.h"]
       (buildpath/"redis-#{version}/include/php/ext/#{e}").install_symlink headers unless headers.empty?
     end
-    %w[
-      redis_array_impl.c
-      redis_array.c
-      redis_commands.c
-      redis_cluster.c
-      cluster_library.c
-      library.c
-      redis.c
-      redis_session.c
-    ].each do |f|
-      inreplace f, "zval_dtor", "zval_ptr_dtor_nogc"
-    end
-    inreplace "library.c", "#include <sys/types.h>", "#include <errno.h>\n#include <sys/types.h>"
-    inreplace "library.c", "ext/standard/php_rand.h", "ext/random/php_random.h"
-    inreplace "backoff.c" do |s|
-      s.gsub! "ext/standard/php_rand.h", "ext/random/php_random.h"
-      if File.read("backoff.c").include?("#include <ext/standard/php_mt_rand.h>")
-        s.gsub! "#include <ext/standard/php_mt_rand.h>\n", ""
-      end
-    end
-    inreplace "redis.c", "standard/php_random.h", "ext/random/php_random.h"
-    inreplace %w[library.c redis.c], "php_hash_bin2hex", "zend_bin2hex"
-    if File.read("common.h").include?("ext/standard/php_smart_string.h")
-      inreplace("common.h") { |s| s.gsub! "ext/standard/php_smart_string.h", "zend_smart_string.h" }
-    end
-    %w[
-      library.c
-      redis_commands.c
-      cluster_library.c
-    ].each do |f|
-      inreplace f, "zval_is_true", "zend_is_true"
-    end
-    %w[
-      redis.c
-      redis_cluster.c
-    ].each do |f|
-      inreplace f, "ZEND_WRONG_PARAM_COUNT()", "zend_wrong_param_count(); RETURN_THROWS();"
-    end
-    inreplace "redis_cluster.c", "WRONG_PARAM_COUNT;", "zend_wrong_param_count(); RETURN_THROWS();"
-    %w[redis_session.c library.c redis_array_impl.c cluster_library.h redis_cluster.c].each do |f|
-      inreplace f, "INI_INT(", "zend_ini_long_literal(" if File.read(f).include?("INI_INT(")
-    end
-    %w[redis_session.c library.c redis_array_impl.c redis_cluster.c].each do |f|
-      inreplace f, "INI_STR(", "zend_ini_string_literal(" if File.read(f).include?("INI_STR(")
-    end
-    inreplace "redis_session.c" do |s|
-      s.gsub! "strlen(save_path)", "ZSTR_LEN(save_path)"
-      s.gsub! "save_path[", "ZSTR_VAL(save_path)["
-      s.gsub! "save_path+i", "ZSTR_VAL(save_path)+i"
-      s.gsub! "estrdup(save_path)", "estrdup(ZSTR_VAL(save_path))"
-    end
-    inreplace "library.c", "EMPTY_SWITCH_DEFAULT_CASE()", "default: ZEND_UNREACHABLE();"
-    inreplace %w[
-      common.h
-      redis.c
-      redis_array.c
-      redis_cluster.c
-      sentinel_library.c
-    ], "XtOffsetOf", "offsetof"
   end
 
   def install
