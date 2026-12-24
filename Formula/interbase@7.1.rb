@@ -20,9 +20,9 @@ class InterbaseAT71 < AbstractPhpExtension
   init
   desc "Interbase (Firebird) PHP extension"
   homepage "https://github.com/php/php-src"
-  url "https://github.com/shivammathur/php-src-backports/archive/19db02dfc0c93c3dcddf34df282ee6db125203df.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/751a652c6ab96a2a6df14c7061c1a9e4bead307a.tar.gz"
   version "7.1.33"
-  sha256 "053573e6077d61663bb95d2130b661efa52c5b10f9379243fcbdac9ce01b1e99"
+  sha256 "0962261b8492bd6fa184c666b576e15bafa755bd421778b58260c68959f89864"
   license "PHP-3.01"
 
   depends_on "shivammathur/extensions/firebird-client@3"
