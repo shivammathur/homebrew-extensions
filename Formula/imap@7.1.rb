@@ -17,13 +17,13 @@ class ImapAT71 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    rebuild 4
-    manifest_sha256 "a0ddab4245c5e89101ee21cc0e3d2652c835a95b2b60c39f766aec774bec0701"
-    sha256 cellar: :any, arm64_golden_gate: "971a7ae0d3d3849b06aae6b6bbf9ee6385c44f26502e91e8ba56e83286e75742"
-    sha256 cellar: :any, arm64_tahoe:       "c69dfc98f9acfa98e7278b336128b5bc996343386940f8234a2f89f9a6c39ad4"
-    sha256 cellar: :any, arm64_sequoia:     "02608f046287ecb4b2d2fe0c58caeaeb8739ad9f5e9ee0ca595c85a2e29e6f43"
-    sha256 cellar: :any, arm64_linux:       "6645de396d1ce92a8c02d7189ad1ccc0ad94d7a28d3ffac411c40e4d52d02f87"
-    sha256 cellar: :any, x86_64_linux:      "1e618cedecb0337b3df3fb68ee4755d848ba3976e594b470ed6f5e9df347c4c7"
+    rebuild 5
+    manifest_sha256 "54ac9dc7440671d3e5a5af0dbb297a8889d60b0014d8d5537ab5f9e1566314c9"
+    sha256 cellar: :any, arm64_golden_gate: "2ffaf2a93ffbba897c6eecdb898560f1d80484e49c9452da1c9e4b2491dd490c"
+    sha256 cellar: :any, arm64_tahoe:       "a6642593818eef0dedba4f8ba94ab84e716fd1c5f1e3e47494bf92ca580fa1c8"
+    sha256 cellar: :any, arm64_sequoia:     "f27d56bfcb42bd9e7b1bd8cc59f52c7174c211fc04ea4d0f0004e839163fce4e"
+    sha256 cellar: :any, arm64_linux:       "76810632aa49dd172cb0eea41a24c89b24094a83507493bebb1f785ed875ed62"
+    sha256 cellar: :any, x86_64_linux:      "545e1312ffb2f1c0e1888cd8784a7d263c18e6cbf3da8ba466d8c33ab767b15b"
   end
 
   depends_on "krb5"
