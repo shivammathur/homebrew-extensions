@@ -17,13 +17,13 @@ class SnmpAT56 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    rebuild 4
-    manifest_sha256 "7c078e2fcb7d1f14966625039274cbbc2b2a1dd34b0cbd7fe6626eb5ecd182e3"
-    sha256 cellar: :any, arm64_golden_gate: "546aa86f77dc608e88d1b3081617b4783267eecfbc162ec62dd8a5a4f4f031aa"
-    sha256 cellar: :any, arm64_tahoe:       "fe648d5320fb89f8dcac2a004d2209680f52bd336c48ca472048536ddbf0cf62"
-    sha256 cellar: :any, arm64_sequoia:     "6984fafc7bfd1aab096034f95c5961007b106060593db3b6227cdc992429418c"
-    sha256 cellar: :any, arm64_linux:       "4942ba87041ac35a921a1a3d96dcdd9632d4dbb2f06435c79c076d517ddf5c54"
-    sha256 cellar: :any, x86_64_linux:      "e074b01afef2b55fdba280bd0fb72656b6f8e9dc995966555789c943e5a4e3cb"
+    rebuild 5
+    manifest_sha256 "6e3f1f479035561557666903b007959598c6aa6145c7930d4f9b67929dae61c4"
+    sha256 cellar: :any, arm64_golden_gate: "cef21624294ef4583b428a603c6bf9e96dcda81ec949c812daca816be65f03f6"
+    sha256 cellar: :any, arm64_tahoe:       "b7122da78e181a1c027ac65e80effb552498e6253a4838df00434f86cd79b7ec"
+    sha256 cellar: :any, arm64_sequoia:     "49f7adf8b83b872297c275b50eebfaf91e1fb54b89cd7d59ba1206808c975386"
+    sha256 cellar: :any, arm64_linux:       "befa5139369262f9b845859886d6008dd14ec1cfea7831ef5bc86021a3231de6"
+    sha256 cellar: :any, x86_64_linux:      "93b2bae7e40d3ac8abf1128d4a47a1f6853af5f5cc7e83debda40031fc95e8a5"
   end
 
   depends_on "net-snmp"
