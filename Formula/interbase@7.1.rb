@@ -9,13 +9,13 @@ class InterbaseAT71 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    rebuild 7
-    manifest_sha256 "37150746088b6019aaf79a10dd7a69f8fb97d2e2ef6056d83e2c18c0ac4e0658"
-    sha256 cellar: :any, arm64_golden_gate: "0f3bc9ca163f7f5207143d158303bf2938831b05c425af53800d4a462108f327"
-    sha256 cellar: :any, arm64_tahoe:       "e3fad68c08bea849aaa07a1e6f56b5173fb44a30f5c598d530b592d3c64a6aa3"
-    sha256 cellar: :any, arm64_sequoia:     "13fd19b5fe9236ff5251615586b03d165ce163f1a364aee79dc0888a9ee09e57"
-    sha256 cellar: :any, arm64_linux:       "a37b6d227c886e4a374e0761a525338039d369ee0a2ba3666ebd5b4b95b5d0be"
-    sha256 cellar: :any, x86_64_linux:      "cf4480dbc43f1640773c97c0cefd821977e8a8f5c942f84c148c22d05c4c02d4"
+    rebuild 8
+    manifest_sha256 "08e057a56f02f1c48c1b941ab2fa5846496cdcc61fd5668806690977222c44f9"
+    sha256 cellar: :any, arm64_golden_gate: "204bd90b8cfc108d9564b1336c61bee2dc88c48dfd9c053064518e8c470a1574"
+    sha256 cellar: :any, arm64_tahoe:       "a75916c39ba40611252a5a29e824b5efe9a357f6d2d3b290ae2b71ea9047d27b"
+    sha256 cellar: :any, arm64_sequoia:     "98daa6a8b40960728c1d7b186bab0393da40ab43c857b3afe9907f976c52f962"
+    sha256 cellar: :any, arm64_linux:       "57d87eb9af0d2f26dd0d03c4c77c9ef73d421a1d8d1dae887d95377d82945c9b"
+    sha256 cellar: :any, x86_64_linux:      "4d1df7c81a4e04eb7963415b18e8124d4190322b8805ded68911543d6bedba1f"
   end
   init
   desc "Interbase (Firebird) PHP extension"
