@@ -21,12 +21,12 @@ class FirebirdClientAT3 < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "2e15f168f7ad67fa10e9c074068b75d854743b2b2ddb85c6db73c167c654a8f6"
-    sha256 cellar: :any, arm64_golden_gate: "a6a9b78f3fa6ef241da643fbab032dd373b100cdbe45d005c2d69f59b4fffc0f"
-    sha256 cellar: :any, arm64_tahoe:       "2e6c3811e50bf8c5bc0138caea7647c4d5eb74abaa43bce7ce82b64609ebfc9f"
-    sha256 cellar: :any, arm64_sequoia:     "4a2cd2587475d2c94085cae46e0440d1f692d9edf1f1a6888a1a131475898021"
-    sha256               arm64_linux:       "9578675f602024c1e6abd4cdb003a157449546a2e3ce5d99e7701a5c389287fd"
-    sha256               x86_64_linux:      "2e5aaa71444512cf8a1789d04f3f0df6ad4c23e1693bb951c5b9a908494d8e95"
+    manifest_sha256 "e8507a91f133efd9e498be3f8cc764da08ecf2f4733b0e8151fdd89bad32920e"
+    sha256 cellar: :any, arm64_golden_gate: "a2469a741c8713358e58ee7fa149971fd165a7e73307514198fc806ae251b76c"
+    sha256 cellar: :any, arm64_tahoe:       "5a0a9cb546ea0d9c13fff466778bc5b5962a7b06e20e15522c7cee0070d9dad9"
+    sha256 cellar: :any, arm64_sequoia:     "e5c8be02d444b6826391fc68fb8cb748e211d0cc537cbd3837720168599433fe"
+    sha256               arm64_linux:       "5801f50beb90d181adedd47720324f46c4a45568fb893616452f4457f82c7a93"
+    sha256               x86_64_linux:      "9bdb4582a025d34407fff5acb36d46ec27ae6c6f84a7b0f70b3d2698e1cb32e0"
   end
   keg_only :versioned_formula
 
