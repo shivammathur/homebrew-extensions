@@ -6,13 +6,12 @@ class FirebirdClient < Formula
   env :std if OS.linux?
   desc "Client libraries and headers for Firebird database"
   homepage "https://firebirdsql.org"
-  url "https://github.com/FirebirdSQL/firebird/archive/refs/tags/v5.0.4.tar.gz"
-  sha256 "5e5f77592713ac77f12ba24284530e2855c400d9062333b351c677a509cfb0a3"
+  url "https://github.com/FirebirdSQL/firebird/archive/refs/tags/v5.0.5.tar.gz"
+  sha256 "8f8f7b57237d99fe9fdc40a7c52d9d11d0cb97b08c0b85186e395782f909c92e"
   # License references:
   # 1. https://firebirdsql.org/en/interbase-public-license
   # 2. https://www.firebirdsql.org/en/initial-developer-s-public-license-version-1-0/
   license "Interbase-1.0"
-  revision 1
   compatibility_version 1
 
   livecheck do
