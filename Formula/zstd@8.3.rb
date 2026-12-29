@@ -8,8 +8,8 @@ class ZstdAT83 < AbstractPhpExtension
   init
   desc "Zstd Extension for PHP"
   homepage "https://github.com/kjdev/php-ext-zstd"
-  url "https://pecl.php.net/get/zstd-0.19.1.tgz"
-  sha256 "b280d9e9c146586648b0d4c14720220b9e1aaa1a3083a31ab1665784c90601d0"
+  url "https://pecl.php.net/get/zstd-0.20.0.tgz"
+  sha256 "20ec74e4a089d4c819ba94436fc696a6fdcac6a63c2eb8f48e19516ca4d52bbd"
   head "https://github.com/kjdev/php-ext-zstd.git", branch: "master"
   license "MIT"
 
