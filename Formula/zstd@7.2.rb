@@ -20,12 +20,12 @@ class ZstdAT72 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "0969dc1e3154f339c7ae76dfbd039efcfd2d79631b7508c91f5fca328d63d8bf"
-    sha256 cellar: :any, arm64_golden_gate: "1b5a5ba7793855d5d60e8a663ade5c46ff6fc0fb0f95cf3924da1779b5c1e3c9"
-    sha256 cellar: :any, arm64_tahoe:       "44fe225f085beac8b50c53cd64a5339bf92e93d5fbca26c46a1bffbc53a948e7"
-    sha256 cellar: :any, arm64_sequoia:     "16cccaf7cea64ac6df6a463baab203682011a2c6acc12cd96cc8f1c358358da9"
-    sha256 cellar: :any, arm64_linux:       "c948ed67ded55b7d5c78553660427fb14db1653ed4bccd45eeaccc830ccdfc0d"
-    sha256 cellar: :any, x86_64_linux:      "606887e9e5a75bd8399793cf4988c1effd7afc5be03c47584b86ce041caabbe3"
+    manifest_sha256 "82977e4bbc35689417750ffe131578c3ff4bcc7421102b3e37c6c1487b46a23e"
+    sha256 cellar: :any, arm64_golden_gate: "51775758d5f586d5246f1bc31444f3d600106332383f301ab94b9d6ce092f819"
+    sha256 cellar: :any, arm64_tahoe:       "4ddff164ce1f06967bb71899d9dd8690b33bde194f1632088d79e178ba354552"
+    sha256 cellar: :any, arm64_sequoia:     "b30c23807dc785e72c3950d697a926b71a12e515cf736442b32708a98daf962e"
+    sha256 cellar: :any, arm64_linux:       "b89e5ba830e5ac3536da6ff247cbaf59405d48ccca93a1ff27082402d3770ad8"
+    sha256 cellar: :any, x86_64_linux:      "46e7e5d54ccc1647aa90c749983a8a6b804e4781304bb17568e8a7d5dc1b727d"
   end
 
   depends_on "zstd"
