@@ -75,6 +75,9 @@ class AbstractPhpExtension < Formula
     ENV["PHP_AUTOCONF"] = "#{formula_opt_bin("autoconf")}/autoconf"
     ENV["PHP_AUTOHEADER"] = "#{formula_opt_bin("autoconf")}/autoheader"
     system "#{formula_opt_bin(php_formula)}/phpize"
+
+    # Override the generated Makefile's LIBTOOL so macOS modules use two-level namespaces.
+    ENV.append "MAKEFLAGS", "LIBTOOL=#{formula_opt_bin("libtool")}/glibtool" if OS.mac?
   end
 
   def write_config_file
@@ -126,6 +129,10 @@ class AbstractPhpExtension < Formula
       depends_on "autoconf" => :build
       depends_on "pkgconf" => :build
       depends_on "shivammathur/php/php@#{@php_version}" => [:build, :test]
+
+      on_macos do
+        depends_on "libtool" => :build
+      end
     end
   end
 end
