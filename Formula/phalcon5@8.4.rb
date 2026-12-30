@@ -10,6 +10,7 @@ class Phalcon5AT84 < AbstractPhpExtension
   homepage "https://github.com/phalcon/cphalcon"
   url "https://pecl.php.net/get/phalcon-5.25.0.tgz"
   sha256 "b0e84dcd41b7d9647bbce7af1a5467aab8d73d02da4b4ef6c703320dac0b213b"
+  revision 1
   head "https://github.com/phalcon/cphalcon.git", branch: "master"
   license "BSD-3-Clause"
 
