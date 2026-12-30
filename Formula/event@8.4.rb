@@ -7,10 +7,11 @@ require File.expand_path("../Abstract/abstract-php-extension", __dir__)
 class EventAT84 < AbstractPhpExtension
   init
   desc "Event PHP extension"
-  homepage "https://bitbucket.org/osmanov/pecl-event"
+  homepage "https://github.com/rosmanov/pecl-event"
   url "https://pecl.php.net/get/event-4.0.2.tgz"
   sha256 "7677258f5dc324752b310cd7c3c5f64baf36b49a89708247bfe0a3d3218b0069"
-  head "https://bitbucket.org/osmanov/pecl-event.git", branch: "master"
+  revision 1
+  head "https://github.com/rosmanov/pecl-event.git", branch: "master"
   license "PHP-3.01"
 
   livecheck do
