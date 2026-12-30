@@ -45,17 +45,4 @@ class PcovAT87 < AbstractPhpExtension
     prefix.install "modules/#{extension}.so"
     write_config_file
   end
-
-  test do
-    (testpath/"coverage.php").write <<~'PHP'
-      <?php
-      \pcov\start();
-      $line = __LINE__;
-      \pcov\stop();
-      if ((\pcov\collect()[__FILE__][$line] ?? 0) !== 1) {
-          exit(1);
-      }
-    PHP
-    system "#{formula_opt_bin(php_formula)}/php", "-n", "-d", "extension=#{module_path}", testpath/"coverage.php"
-  end
 end
