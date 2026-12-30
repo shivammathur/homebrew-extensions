@@ -16,16 +16,12 @@ class Phalcon5AT74 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cd8fd7983167ba4d42e62ad59fde4d25b0fc747629f4a1352627261b4ec4561c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3a658a04eeee0a39dd5592114ca87936cb2084d3e27bf1aa8212d31d1049c628"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "a3413b0641259c3c9143ae9873a9dfe3ebfb65cc389488768b2148db0a977b3c"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "dd2ba9f35c1f732a13d388e1b1e37f0cec53ab5cd3cd448d746d14b168f46bdb"
-    sha256 cellar: :any_skip_relocation, arm64_monterey:    "c29b8b9aae57e7bac5b1713deb2b4759a912e9ec9207061c4a7a72bb3d187e59"
-    sha256 cellar: :any_skip_relocation, sonoma:            "455920369fc7d90df98ffe70032dece7d9e582681daaa5ca1018b662b202c135"
-    sha256 cellar: :any_skip_relocation, ventura:           "046ed5732cba376db4398f7f1cce2f12dc9feb6efc58e7244bfb8eb717d2d890"
-    sha256 cellar: :any_skip_relocation, monterey:          "31de9cfcea3ddb7d94e9d0ece24329e1de5ac39d803d81f1ebe64477d3c701e0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4db592df613b2664dd7abc8703ba13d1bb3138c38a8feaf2e3c302c8dd711d1e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "58aeb56da3f2f4bf35c493b0d90e85f79e9322f986135f8341f1db8ec1527411"
+    manifest_sha256 "96a5afeacafd89faa90e80ba67c035d66470056fa33a6ffd01d0e17a72219055"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "15ad6485495ea359a1793011b8f70f1643761aa52fd0b28412934ef5ff29598f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ebf3ffe3785eaff3256a6885a38cc5fc8ae4e402476f623746bafd4412f5bbbb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "095019bf660685e404838839a460106e9e4ccd98094582c6665a0576f5f1d0f7"
+    sha256 cellar: :any,                 arm64_linux:       "9512f028fbd44af4e86e6e5868dfbb0de564f12b87952a3c0df32c635234171b"
+    sha256 cellar: :any,                 x86_64_linux:      "d848d55d97e9a3b0713f1c2fbd1924141f9cd5756f2f2c0937ab084efdd0d230"
   end
 
   depends_on "pcre"
