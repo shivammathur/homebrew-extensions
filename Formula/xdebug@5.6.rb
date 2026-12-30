@@ -16,14 +16,12 @@ class XdebugAT56 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dc4bb035361c1593166d57c981d7e3066d41d6feada649f248a2fdf16d105648"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "53d32e6996a6ee4b70602020831ada06909c6e04590be2ab8a0a9f7f8868a882"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "46fa1ffb1cabb564f3355b214a602b02cfe74d091be8d6e3dec5554890ac9e40"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "7eeb0ffa62c2cd08c291762f1b3ef34bd70c573af952c345f6e1fef253270dbc"
-    sha256 cellar: :any_skip_relocation, sonoma:            "da1957b11216c8a8f4b17a84f3fd63058fb75be3f44b3bf83dc76973589fb534"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "25109ed2684223609dd44e97cd8971910c2c5bc1257e2c7d94b8cb86f48dc282"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "bee0b8a7a9826c6894ae414945f30c549d939a9c5052b0d4f10fbd59b70eef22"
+    manifest_sha256 "619b80b4730681c5c02a89a9ebd0f7a2d344f5e8a853638f52c4a2b90cd47bd1"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "46c7a364a5f7de3cdf3a4fe3bd8d46671c71f7e62190cc33952c2b1364d9fc21"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bd65521ea2a7ce69b018a4531dd65424a291dd0c6d56ffc02cfdbac0936ef437"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "57a73f1a628819044ad6c57ab472fd728df6e771943f4a4c77b90feb4f76e3e9"
+    sha256 cellar: :any,                 arm64_linux:       "aaa589c6d4bd42ff79471bc21c39d0ff7577b9b9781a9a9071509b9041f29d08"
+    sha256 cellar: :any,                 x86_64_linux:      "a2cadcfea4b7ca293544b05c78fff1339293eea66e7c7f0d1241d0cb61354675"
   end
 
   conflicts_with "uopz@5.6", because: "uopz for PHP 5.6 conflicts with Xdebug."
