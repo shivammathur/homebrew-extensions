@@ -16,16 +16,12 @@ class ProtobufAT74 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d2675589da797d0009b98602a89af757e54d25d1e208c9d3dd02412927ebe548"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e5ad87f2b262d936c97b0c9b9f798734bf32d888efc11e0908cb5be6e87ddd9b"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "8e35424b4311a19cce3bd616e4757625627c6eecf3d804b354cda9e6cc20f98e"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "b4e018df3faf93ab56e303b2ce2b5243aada1a3484be20177fb763a48fde57f8"
-    sha256 cellar: :any_skip_relocation, arm64_monterey:    "da2b0f1e4ca9aecb686ac2acf54492f0470597c83ce65450f56d7c75a5f29595"
-    sha256 cellar: :any_skip_relocation, sonoma:            "1c300b0b022cb6ffcedde5d19eb13197e0b1da9aa2211e9a9e324f5952d414e7"
-    sha256 cellar: :any_skip_relocation, ventura:           "dd2bfbb6cfc9f3b427b6432b7e7ce05945444226996981bf1e11aade6dfa1c78"
-    sha256 cellar: :any_skip_relocation, monterey:          "7515686432f3f78640c34fe7d93cbad7ed598926314ccdb2299be03b55384b72"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "26835ed8819afd059702d5d800969e95d55effe3c2d1260479bfbf668153e8a3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "e3174e61409f590a9ec6a99e18ba7f6cc5d28590cc688e67017551ffa1cf622b"
+    manifest_sha256 "431b203c80d7cbaa50f93ed258840cf3a0e526975e1a95f7131e6ea681f3ac19"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8edd070788f367b9481457691aca6e3c7cc605e16d6e00028d87dee56ea607f0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "efe930a0df21df9cc12ef79cd017528c134022c0042a0edffcb9f825bb723b6e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "45982847ea2fd1dba785153da5e9efd83caa0be972aa3fa971d36d15baba59eb"
+    sha256 cellar: :any,                 arm64_linux:       "ebe7e33e6e01c7048c27470a70d46ed55752cd36f0235de91fac9f7ae67a39dc"
+    sha256 cellar: :any,                 x86_64_linux:      "7ecac5a8f205c953654cc5a08e3390c48671c887d4d15d85563d4c1983fd9cf7"
   end
 
   def install
