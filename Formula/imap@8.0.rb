@@ -10,7 +10,7 @@ class ImapAT80 < AbstractPhpExtension
   homepage "https://github.com/php/php-src"
   url "https://github.com/shivammathur/php-src-backports/archive/27964b7474b63884b8c73239feefb6076919c9b8.tar.gz"
   sha256 "4a0ab4cd5c71d8717f929781cb96903ded9999ec9d7d719d3dcfd3b70602a2ab"
-  revision 1
+  revision 2
   version "8.0.30"
   head "https://github.com/shivammathur/php-src-backports.git", branch: "PHP-8.0-security-backports"
   license "PHP-3.01"
