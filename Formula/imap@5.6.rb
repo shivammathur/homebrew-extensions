@@ -11,7 +11,7 @@ class ImapAT56 < AbstractPhpExtension
   url "https://github.com/shivammathur/php-src-backports/archive/04fbf9492ad4e7f443392f7a69622af95e3f1188.tar.gz"
   version "5.6.40"
   sha256 "35083c568742a97aaf77aeed8f7d1934ab79aa4d66f0c1ccaff0cccad3a47499"
-  revision 1
+  revision 2
   head "https://github.com/shivammathur/php-src-backports.git", branch: "PHP-5.6-security-backports-openssl11"
   license "PHP-3.01"
 
