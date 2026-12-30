@@ -21,11 +21,12 @@ class DsAT86 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0e3fc6515ccb8ca2f690a568a47a92a6d62170d31de3d4e68f07c36d15558872"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dc03c990934e5cca16bd1df00c6a518b018c1a4d15a6934c3f331d649a37e87f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "638636c69234d4b1089ed2fd12becd77a5571c67861fcf7c5afb6bc7ed8fdb71"
-    sha256 cellar: :any,                 arm64_linux:       "458b65fd898cba821048327cca4c20f56d9d8e66324933ce6f5f3854282ff16c"
-    sha256 cellar: :any,                 x86_64_linux:      "27a6c47f5ad8329d5e44dbe7fae8eed6ca0bfce92986938417443f5d78cff24f"
+    manifest_sha256 "3d6fa5881acb3140309166bf5518a8363d10f0797354241e76e604d41ed8a75c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "796ad6514caa272d63da52cbe53e4552fe33d886c55ac2cb7d3e4fb1bec3842c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "076fefcaa9bd1d4e9a1df107974538f512944d3925e1d8ff0a3d0af10be438c3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0134af818e050d806d2bdf94dc8133810037a99553dbe4ec9919ea913c19919f"
+    sha256 cellar: :any,                 arm64_linux:       "54e4860422abad66afb7df06000773c80b195b5c1f70f3dcdc595e988d34b64c"
+    sha256 cellar: :any,                 x86_64_linux:      "079fe740fd0fd78ce43b2c26e8b4c384ead3dd8fac2f7d33c40ee95ec5111fde"
   end
 
   priority "30"
