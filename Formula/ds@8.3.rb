@@ -21,13 +21,12 @@ class DsAT83 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ed8833890cd1ca46f7730db3cae7f253382c291fe7bc3da6c636a5798a08c063"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8b9571a410c6cc568b62f5a7ff81c55db05de020b77b3a941db897e5fa47860b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8109843f2f475bdfb13ebeeb6666c19e527264038187b94cdae8ed4e0bcd0dd1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "b52342106c35b9b8e90588cede2eb3d00019cde90b880dd09e8590e9f570256c"
-    sha256 cellar: :any_skip_relocation, sonoma:            "827c2130c159d311930f52be25a3103a93643ae7c342f2b9cad1c046d7f34067"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8ee33e9321faa7b2ddbfb42c6b8cc64afb3c6a9fd4b7d301a8033bbc08b19050"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "19275ef014dd15c6b09ddb63b526631678d957112b454f6914d150235dbc8b5d"
+    manifest_sha256 "e84ed3ee8150f5bb624f8d7befa84343516c384ba3851c3372717b13af196f3d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "20808d0dfab600e3447ea00f53d032eea391cf9712442cc4a9801b59ed8e7006"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "35e6b2be411c37a7b697d1d180ef28daf75c3e1983d6e811165e217faa0e3938"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c21af7896d7139bfabf1b2f061162d3c5793a0acaee9fc8650aba644db44e3dc"
+    sha256 cellar: :any,                 arm64_linux:       "ae93298340e7303f2217261ded62f7d5ba42dabbb9ca27362d3b8faecf8eb496"
+    sha256 cellar: :any,                 x86_64_linux:      "5dfdc716277985ee7d4ef57dd9d0e1683bb319a98337f1b004ab3df0d6545909"
   end
 
   priority "30"
