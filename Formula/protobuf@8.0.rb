@@ -10,6 +10,7 @@ class ProtobufAT80 < AbstractPhpExtension
   homepage "https://github.com/protocolbuffers/protobuf"
   url "https://pecl.php.net/get/protobuf-4.33.5.tgz"
   sha256 "f6686275fddba251a741570ffac13b5e59f9eaec5ba100ccf2d2e0349eff03b9"
+  revision 1
   head "https://github.com/protocolbuffers/protobuf.git", branch: "main"
   license "BSD-3-Clause"
 
