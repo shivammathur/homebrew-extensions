@@ -21,11 +21,12 @@ class CouchbaseAT83 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "e410341cea17eab0e520cfb90aeedcabb7dc9b7659d8c625c6d1c2a1587cd30c"
-    sha256 cellar: :any, arm64_tahoe:       "e177c8baf675efbca7743f73b78f9e2f03486fc48c24e8a82c45bddd4b801eaf"
-    sha256 cellar: :any, arm64_sequoia:     "cd770dfffe7da7a384c5f2c8b23900bcb2546e08333c539470bff20ee97c2435"
-    sha256 cellar: :any, arm64_linux:       "5cb7f653dd9877c5cdd811260517d6a8c5e31575c0c2611458b36db39f719dec"
-    sha256 cellar: :any, x86_64_linux:      "7b4778a25716164f6b23e5a38fa0826315745368863debde5fe9cf9ffda29402"
+    manifest_sha256 "6e530bed7a1d0128f746a34c994b52d12f6fab7fcf5c6a0f71b2e5de565f787d"
+    sha256 cellar: :any, arm64_golden_gate: "7988a4401852730e9020cb94226f3034ded479e6731144b7696c7de30ad42803"
+    sha256 cellar: :any, arm64_tahoe:       "d4c638ca19853325708d2a53888c963fd90ae509464968ada713bc764d22a9e6"
+    sha256 cellar: :any, arm64_sequoia:     "a226079470726f72d5ffad3b51a5f70397e3cdc514e5719ddbac87cbfc20da23"
+    sha256 cellar: :any, arm64_linux:       "9da72ae4cc04f19c9dcd07fcfdd65ab7f3716315b06bc992f445942c076bd8b5"
+    sha256 cellar: :any, x86_64_linux:      "75d284e65f908251cb21ad8ab69eb98ae5cecc737b62a814e19f24fc939c2e2b"
   end
 
   depends_on "cmake" => :build
