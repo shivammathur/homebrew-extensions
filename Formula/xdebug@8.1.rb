@@ -10,6 +10,7 @@ class XdebugAT81 < AbstractPhpExtension
   homepage "https://github.com/xdebug/xdebug"
   url "https://github.com/xdebug/xdebug/archive/3.5.3.tar.gz"
   sha256 "954e56021668121ecc50b92d2ad1ce945f22ecf81ffc5bb5835219485b12ef5f"
+  revision 1
   head "https://github.com/xdebug/xdebug.git", branch: "master"
   license "PHP-3.0"
 
