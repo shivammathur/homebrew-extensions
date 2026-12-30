@@ -10,6 +10,7 @@ class PhpredisAT86 < AbstractPhpExtension
   homepage "https://github.com/phpredis/phpredis"
   url "https://pecl.php.net/get/redis-6.4.0.tgz"
   sha256 "d57629a0f312a0b5e6ff7c8b68c57774c743904682ee0e7ac13a2f050cd1a97a"
+  revision 1
   head "https://github.com/phpredis/phpredis.git", branch: "develop"
   license "PHP-3.01"
 
