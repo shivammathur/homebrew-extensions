@@ -13,7 +13,7 @@ class ImapAT73 < AbstractPhpExtension
   sha256 "cfca3fa7269178b51191c861c25a022b57d81e885f408904ffe34e0d4b5d6841"
   head "https://github.com/shivammathur/php-src-backports.git", branch: "PHP-7.3-security-backports"
   license "PHP-3.01"
-  revision 2
+  revision 3
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
