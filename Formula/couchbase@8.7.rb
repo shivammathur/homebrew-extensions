@@ -10,7 +10,7 @@ class CouchbaseAT87 < AbstractPhpExtension
   homepage "https://github.com/couchbase/couchbase-php-client"
   url "https://pecl.php.net/get/couchbase-4.6.0.tgz"
   sha256 "75c692523b31201e4c6ebb753229f7b5b465eb87e42e2573e573b11225d9e2e4"
-  revision 2
+  revision 3
   head "https://github.com/couchbase/couchbase-php-client.git", branch: "main"
   license "Apache-2.0"
 
@@ -43,6 +43,24 @@ class CouchbaseAT87 < AbstractPhpExtension
     ENV["CURL_SSL_BACKEND"] = "SecureTransport"
     Dir.chdir "couchbase-#{version}"
     inreplace "src/php_couchbase.cxx", "zend_parse_parameters_none_throw", "zend_parse_parameters_none"
+    # PHP 8.7 uses designated initializers and enum fields that C++ cannot initialize with integer zero.
+    inreplace "src/php_couchbase.cxx", "ZEND_MOD_END", "{}"
+    inreplace "src/php_couchbase.cxx", /STANDARD_MODULE_HEADER_EX,.*?STANDARD_MODULE_PROPERTIES_EX,/m, <<~EOS
+      STANDARD_MODULE_HEADER_EX,
+      .deps = php_couchbase_deps,
+      .name = PHP_COUCHBASE_EXTENSION_NAME,
+      .functions = couchbase_functions,
+      .module_startup_func = PHP_MINIT(couchbase),
+      .module_shutdown_func = PHP_MSHUTDOWN(couchbase),
+      .request_startup_func = PHP_RINIT(couchbase),
+      .request_shutdown_func = PHP_RSHUTDOWN(couchbase),
+      .info_func = PHP_MINFO(couchbase),
+      .version = PHP_COUCHBASE_VERSION,
+      PHP_MODULE_GLOBALS(couchbase),
+      .globals_ctor = PHP_GINIT(couchbase),
+      .post_deactivate_func = ZEND_MODULE_POST_ZEND_DEACTIVATE_N(couchbase),
+      .build_id = ZEND_MODULE_BUILD_ID,
+    EOS
     inreplace "src/wrapper/logger.cxx", "zend_atomic_bool_store_ex", "atomic_store"
     safe_phpize
     inreplace "configure",
