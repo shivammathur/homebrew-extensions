@@ -21,12 +21,12 @@ class PhpredisAT83 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "1de1edabff4d07d7322e5bb96f543524e2935faf16a3448828bbccf32bd6f708"
-    sha256 cellar: :any, arm64_golden_gate: "fb2deb6bf20eb43174f92f1da7cbb457d2b9825345edac4a69d04f8de854efda"
-    sha256 cellar: :any, arm64_tahoe:       "fc882642edea79515b7b4992f1ec58d09e72c0b1d65d05fd4be655226b954ff1"
-    sha256 cellar: :any, arm64_sequoia:     "67fa2a6c44259c0b5d4057b717627b51eb4df1b549ea9522bdc925dc172834cb"
-    sha256 cellar: :any, arm64_linux:       "03c31cb1841f57a3f6f173ed5de5cb1166337d08c13476fdcac36f16d40c3f72"
-    sha256 cellar: :any, x86_64_linux:      "cd10a8e0c9e5a925529f98334b8eef07ea020018f2c8ee766948ef516d890e0b"
+    manifest_sha256 "b4da486728baa69079337d764456878478ff87b6afe52d60bcbafd1fc482c414"
+    sha256 cellar: :any, arm64_golden_gate: "3ec328f7c80e891e0346ccd583b27bf87dcc00479b269f94516932d60e615d25"
+    sha256 cellar: :any, arm64_tahoe:       "66941d3ff530a1820be259b5831b4658a1aeeb867859e40f0c4c9e88a2553fba"
+    sha256 cellar: :any, arm64_sequoia:     "865b3d806ed3a6f86e2e567e829aa1317ec276e496ae638692c737d58d563464"
+    sha256 cellar: :any, arm64_linux:       "cb9e44d695decd16e08084cfa184935a5d39995f5ca59ee06ea33af4724e5be9"
+    sha256 cellar: :any, x86_64_linux:      "e432346901c50507093d209fe4c2f8f502abecb513023a8a83baf3678c7e70c7"
   end
 
   depends_on "liblzf"
