@@ -16,18 +16,12 @@ class XdebugAT74 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256                               arm64_golden_gate: "41810e0ecb8111490d816b0b6ddc160f2d1353b6e6b540819b64cdebb0202da3"
-    sha256                               arm64_sequoia:     "6160312dd3a2f90f5a3f6df4d94c7423968cbf9a4390e727a95806f380b916bf"
-    sha256                               arm64_ventura:     "23d415f21e02cdc58e73f1a722f556d32b6a208e6606545072de48697b9b773e"
-    sha256                               arm64_monterey:    "b159d154d361dd85bede60b5e022ef1760845e9b42b8b863095936dce228cd45"
-    sha256                               arm64_big_sur:     "ab9bca1022c1243036d51a852412960dfd1f1da57e79eb19fdb1d03c4fc8e3c3"
-    sha256 cellar: :any_skip_relocation, sonoma:            "851040027ba5f32eef0da2e0fa418aac019994d9b792e8021c3d4404d30e5fea"
-    sha256                               ventura:           "b2f8e1b2079d0e9fd436dd52f8df4ff4d3606c2bfe3d41c41a8466de463bdc51"
-    sha256                               monterey:          "8db8eb07582f265df2044db5251f75d03acfffc87dfff32e63bd1d37ac7611e5"
-    sha256                               big_sur:           "b83e210c171ab66180684a86c13beceefd9a472284a005024665cc3020dd39dd"
-    sha256                               arm64_linux:       "4028ecfaaca4bcf81bf03cc3f86e512d9594016d414a91d98711671652500abb"
-    sha256                               x86_64_linux:      "e0f9e52312d052a041620c4ddbdbe68b16acc70c145a6ed5a351de903bb78bf1"
-    sha256                               x86_64_catalina:   "6ab0c95388ab54af02f6fdd731eec06f3cc61c7b4bf590eb1782716537e6b39a"
+    manifest_sha256 "526b662e8eb3122f9967a26e18cf6a2fae2dabf3e779a24277281a559f7e99be"
+    sha256 arm64_golden_gate: "a69523c53ab9d7f562fe5e2d2be84411ef723cd694d7b22698751ea06f77d6bd"
+    sha256 arm64_tahoe:       "610bc310c19adfb572ef694305f987e80d23623ae9d97d7f88242c905417295b"
+    sha256 arm64_sequoia:     "d152aa87ef04a4261d4db132be9f7bcc30e9996c12fbd3ad59c7980e450aee5d"
+    sha256 arm64_linux:       "c4b0d6525dab9d0c592d2842a82f33f97e41a1e6cefe60e35bfa821d12f02be8"
+    sha256 x86_64_linux:      "a11f2c626e4aa41fcbfe641340e900f50469dc7ff8c0bf9984d7ef98dcf6dfbf"
   end
 
   on_linux do
