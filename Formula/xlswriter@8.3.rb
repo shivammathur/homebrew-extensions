@@ -21,13 +21,12 @@ class XlswriterAT83 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "57fc916fef88ba20ed77d6e870e792cb5f7f1848dfd9331e14b41282f1bdac52"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "68e18938f1233081998ec1cfb720071549ee23cfc7988dfdeab4bf278feb960a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5d9ecec084dd5582ae6b647e226e929a86d37f52635566d03e6638a86138294e"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "2e53d84938ac5117b980b6aa291f7e65d0405fc3a66572851f299d9a6ae6268d"
-    sha256 cellar: :any_skip_relocation, sonoma:            "72878ca3f1063e76020662b385738ae523ff23f109e38aee15cc29b79dbbec20"
-    sha256 cellar: :any,                 arm64_linux:       "beade5ff8c7f9b6bfd8a166025c81ab5db0ef94591882e2dda2d8e94bae12336"
-    sha256 cellar: :any,                 x86_64_linux:      "d1e302258cad7ad2801718248156004d74711843ce3bfdddb3836f748a5893f6"
+    manifest_sha256 "52d0cded79565dbfd35424469d2116ad75c0f1cd671638ca6d3e5e1d2a1becae"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "35cd1bfc616bf36c77362c8d0adb9adf2da627d7e47c71d9ebf736ce77d8bbf8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0fd7996b12dcfdf4defb8276905f5937cd2b9422c01e392a6588c80aca73c64b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ccb2a2481baa5fa6159040c7b13821370cb7b6aebc162275952d44ad6809ab5d"
+    sha256 cellar: :any,                 arm64_linux:       "8d6e9f379b5e5757574ca5c30024df5d5e7877c761e10b0c79935b58d141396e"
+    sha256 cellar: :any,                 x86_64_linux:      "ae01cf15a44b3509ae7e7c337b41e5c4556655593ae5bcad39ed161f36fadae6"
   end
 
   def install
