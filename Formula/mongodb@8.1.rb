@@ -10,6 +10,7 @@ class MongodbAT81 < AbstractPhpExtension
   homepage "https://github.com/mongodb/mongo-php-driver"
   url "https://pecl.php.net/get/mongodb-2.5.11.tgz"
   sha256 "0c68e831b0a881c9030b606c794ddd89ed1eade5893e8e5822959fbbf89c8d7e"
+  revision 1
   head "https://github.com/mongodb/mongo-php-driver.git", branch: "v2.x"
   license "Apache-2.0"
 
