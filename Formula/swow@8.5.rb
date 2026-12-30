@@ -10,6 +10,7 @@ class SwowAT85 < AbstractPhpExtension
   homepage "https://github.com/swow/swow"
   url "https://github.com/swow/swow/archive/refs/tags/v2.2.0.tar.gz"
   sha256 "c21deb88a9f6d9e75940dc9d853d5bd58c8c8d00d0f0f8e590f513755f8f9f02"
+  revision 1
   head "https://github.com/swow/swow.git", branch: "develop"
   license "Apache-2.0"
 
