@@ -16,11 +16,12 @@ class CouchbaseAT74 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 arm64_golden_gate: "d294c4d5c20aa5d4a699bec1066af6b0f0507e0746f347105b3381bbfb21ae0f"
-    sha256 arm64_tahoe:       "88bbaeb62e132e057ea21e3dac479bc49ba893f04f1e618269f0f69241416077"
-    sha256 arm64_sequoia:     "107704b2ad16b99caa0f70f0abd8308cd0089bf8885260a4fa04ae2072ba0bc7"
-    sha256 arm64_linux:       "0fda4d3e7abf6824224abad0ecbaeafd44f5d4c949518472aec74e37be57e6c0"
-    sha256 x86_64_linux:      "27b64f1d9814573677d278713ffea94ecc0f56d413fbe83af5a6eb6e214346da"
+    manifest_sha256 "9d0e32774e467385e2539b8976b3d9a7b6befb11f53a4429ec6480cb3b34806a"
+    sha256 arm64_golden_gate: "10fbef7889a37e16c8aa91b967309bfa8b77401d09bc6f9326791a11c40aabbd"
+    sha256 arm64_tahoe:       "36c3187d50a84f2f820de9d54fdf364efe2f82ca3ae40db1dccb15f50d8dc946"
+    sha256 arm64_sequoia:     "5938f53cc1a613fb651822ef637e9d4ca323e6b0fec0ba0959ac4c58a6dd795b"
+    sha256 arm64_linux:       "f6ea7f04b4b75358dd2f0dfd3a6172d4b7386fc113278b9cbbc97895506ce6ff"
+    sha256 x86_64_linux:      "fa5458eab498ba38a2c0a13f55a1f6d746f6a48c2c10ab263d0fefe4e85524d6"
   end
 
   depends_on "cmake" => :build
