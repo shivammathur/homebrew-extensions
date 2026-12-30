@@ -10,6 +10,7 @@ class ImapAT83 < AbstractPhpExtension
   homepage "https://github.com/php/php-src"
   url "https://www.php.net/distributions/php-8.3.38.tar.xz"
   sha256 "c66ae4a604629c44af9a702a60961053cbc989c3b1796c5d8f525a5a8f0ea415"
+  revision 1
   head "https://github.com/php/php-src.git", branch: "PHP-8.3"
   license "PHP-3.01"
 
