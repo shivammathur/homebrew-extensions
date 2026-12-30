@@ -21,11 +21,12 @@ class EventAT73 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "12b6644e345f8961029b55267749092b3aa576dfa4d6ee29259305a2ad82750c"
-    sha256 cellar: :any, arm64_tahoe:       "ae3820eb50fbae8d4e6e42fe6d1993bf27abbc1ed99739168cdf558508e8b644"
-    sha256 cellar: :any, arm64_sequoia:     "d944ff3ebff44fe22c76736e4ab8d7f2f5b0881d72db728f835e3f1eb7b4f8e1"
-    sha256 cellar: :any, arm64_linux:       "e64a74718d5fc260f26c2234aa2db0808c410af195ac82d2ffbacaff7d7517e8"
-    sha256 cellar: :any, x86_64_linux:      "1c69ea0435c32f7319b92a5ddb10d84761a61e538909dabd93aba06dcb4f30d5"
+    manifest_sha256 "ae0648c3775f264e7062b4e81e485a8201af1e264febd591bfebe01d0766140b"
+    sha256 cellar: :any, arm64_golden_gate: "6cf774032282cc3303d6be244638ae343202c083bc2c9d2907c9966e2d10d3b4"
+    sha256 cellar: :any, arm64_tahoe:       "5a915b0ea89a6857d61d2595d9280d17f33ec460f7cb8e59f35f009af7a3a06c"
+    sha256 cellar: :any, arm64_sequoia:     "e0a144b9558b8fa82959226083507391af9505dd48540f63f7ff651e1e05ba3c"
+    sha256 cellar: :any, arm64_linux:       "3ce20e4e96f2f7bc9ceb6e7b8ef3186d58c22ad7025cb385642ee127b11c87b0"
+    sha256 cellar: :any, x86_64_linux:      "0fae2d0e78d480684d77b27df3b05bea296807cddbc3f773afad6e324b4d07cf"
   end
 
   depends_on "libevent"
