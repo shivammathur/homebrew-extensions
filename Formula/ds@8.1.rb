@@ -10,6 +10,7 @@ class DsAT81 < AbstractPhpExtension
   homepage "https://github.com/php-ds/ext-ds"
   url "https://pecl.php.net/get/ds-1.8.0.tgz"
   sha256 "19abac84376399017590e11c08297e6784e332ec7eb26665a55f8818333d73c0"
+  revision 1
   head "https://github.com/php-ds/ext-ds.git", branch: "master"
   license "MIT"
 
