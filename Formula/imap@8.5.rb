@@ -12,7 +12,7 @@ class ImapAT85 < AbstractPhpExtension
   sha256 "0c2c0b1f94f299004be996b85a424e3d11ff65ac0a3c980db3213289a4a3faaf"
   head "https://github.com/php/pecl-mail-imap.git", branch: "main"
   license "PHP-3.01"
-  revision 2
+  revision 3
 
   livecheck do
     url "https://pecl.php.net/rest/r/imap/allreleases.xml"
