@@ -21,11 +21,12 @@ class ExpectAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "b6234635b93ab1fbbfedcc546292ef24820291794207d3d7af447f68c5b3e737"
-    sha256 cellar: :any, arm64_tahoe:       "9cb055880b7c269f2034ad855046204249ebaa01dc109b3cdd8091ce0a782ed9"
-    sha256 cellar: :any, arm64_sequoia:     "61ced44b31e40d380027b0433178605f32b0ebdf340e77e0e3b507445565b78f"
-    sha256 cellar: :any, arm64_linux:       "bb0a4bc8ff6fd194417dd63150b0607af03a985dc9db327399632d1daf76ba61"
-    sha256 cellar: :any, x86_64_linux:      "92eb810bb2876535c38f44928742c49040087fdeb0d52804aa36cea4f1004d97"
+    manifest_sha256 "8c0a73370418b8979ce0e64256f3d37c10c5f1aff03711a551f60090b1dfbb86"
+    sha256 cellar: :any, arm64_golden_gate: "6d72202910903e56c5f963c385b1cecfa27da809b954e67497e31770c657f51e"
+    sha256 cellar: :any, arm64_tahoe:       "c25a0c42cca1ce6dfba52a1afe891242a193d96d0286355927e6b1c6165d4849"
+    sha256 cellar: :any, arm64_sequoia:     "c8dbe7d00ea7c34dbf3da0febdc86f2dfb28116e88f1d7c0da99ded245bcd1ff"
+    sha256 cellar: :any, arm64_linux:       "2388757f61badd4c926f3d1459bc9aad9f1189bf7e5e49b531e546e92fc85694"
+    sha256 cellar: :any, x86_64_linux:      "f1e3e43c6bdd1861eac2ae6018c1a78099107c036e0f2405eb103f1c1e5e2054"
   end
 
   depends_on "expect"
