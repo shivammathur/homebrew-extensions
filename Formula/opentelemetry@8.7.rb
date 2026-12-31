@@ -20,11 +20,12 @@ class OpentelemetryAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d7df98c6464e530aa37d5df346776bd4969fbf3b3707c4c9ba9b00b40f547425"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "179400d885079c1aac2156d7c464f4bcc7acaad753a058164dbcb8b732b99bff"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "70d3b447fc053a4fd394b19daa0465c50945bbef89915fbeadbd8a963282b11a"
-    sha256 cellar: :any,                 arm64_linux:       "5b5d30332ee3e984a6067555a4f36fdd99121f16e85cbb50373142eeb396e78a"
-    sha256 cellar: :any,                 x86_64_linux:      "584b6ea36685a3cfa3278d78f32e4acafcdd1c1d3a30b4a008862c2bc266a508"
+    manifest_sha256 "66f48015d5703662378424ddbb263b5525133a7c446b414ed3be1134453892cf"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ec58f3fc19f17b3174790c7d2f61fbf6816116cd4cb0008d9278bef07d104dd9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f2a9b56ecf41b4059a37fda5f1bd98b91deb9d1e57739aab67c6c1bf4a02f2a2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e14fa75209c0a63ed73f8691d1024b41e10060cc3dc6486495cb73f391389cf0"
+    sha256 cellar: :any,                 arm64_linux:       "d133a4b50ef11dc36376270763d463b94e5b9d8ee1cdaa32c0c40a7a66a4df4b"
+    sha256 cellar: :any,                 x86_64_linux:      "0dfdc8916aa4cfe93e5a35cdabd73d24435451e0fde838d18d36f539591beeb0"
   end
 
   def install
