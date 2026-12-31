@@ -21,11 +21,12 @@ class DecimalAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "7d81f2f85c6281e36de2f44353847e96a87049a83abc7da5a5d3bb93c6d3a725"
-    sha256 cellar: :any, arm64_tahoe:       "3fe50b31a7d32675f2f0f794f508abbd092c769747f7daa2abba299435940a00"
-    sha256 cellar: :any, arm64_sequoia:     "5be69585e57097618759149a3ed8f0418e11f1ffde5255aa7033c02cc6ebd7fc"
-    sha256 cellar: :any, arm64_linux:       "7353f805980cc395dc169f366593ace31f44e837cbe626afad2724c69c7e44a4"
-    sha256 cellar: :any, x86_64_linux:      "9019e61ff42483b15b4a4741e1b1cffacd3631a284659cc602a5fd8d373a7b58"
+    manifest_sha256 "70d29ea15cf71cc9c21620d4fcb94bc1e1b6ac9b03f0f574862a4cc657ce3e07"
+    sha256 cellar: :any, arm64_golden_gate: "12aa226bd11964e20009b3a59fd13ae8d9e0f50695b3a0c54d8fa2ca2af169ab"
+    sha256 cellar: :any, arm64_tahoe:       "e196f0c79496c9f91fca1c028e0d9f681c9f78d10e4540cc68cb48931c3623bd"
+    sha256 cellar: :any, arm64_sequoia:     "8330399e652e493dcecdc010bb753aac3dc01b1b019b49e406d9e8de54b199fe"
+    sha256 cellar: :any, arm64_linux:       "b3c86e172db654e15e87e944816671954b1b3a2f161d615a1c61ff3dadf477da"
+    sha256 cellar: :any, x86_64_linux:      "38672c45452939153b8f2d9460de831bb1dd7a42237279a0bc13d3deafc05497"
   end
 
   depends_on "mpdecimal"
