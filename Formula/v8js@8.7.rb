@@ -17,11 +17,12 @@ class V8jsAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 arm64_golden_gate: "a38e5c201e652c266814242b21c8019485b97442bead7f64cb08de58035ad8bf"
-    sha256 arm64_tahoe:       "3bf072780ebe3ac2b5f38acf73bfa67b0fec26da974601f1a9792f83e0c87ce8"
-    sha256 arm64_sequoia:     "e35abb0999aea5a5b843fe82d19135b6c4fda129e70995354d7e359af740b490"
-    sha256 arm64_linux:       "9b1585f2bc5821dbf36da19cb017c0410493c16eadbbd27ec6033eb526bcef99"
-    sha256 x86_64_linux:      "f7abf8d1048475c7c8a9e9b1f5dd9fa4cd9e0fa70115bff254608e6108de71a4"
+    manifest_sha256 "10408e125551c35240cfbd95bb3ce786585ca4acd14a25caebb8275e4abcf76c"
+    sha256 arm64_golden_gate: "90659e0a0fc375acb37c1390f66335aa59682e67d6c78efcb297ac30ca36e7e9"
+    sha256 arm64_tahoe:       "7c74167578f088a56f5b1abe4c05b8a81403e413eb62c7b3278891685060d8c5"
+    sha256 arm64_sequoia:     "0f2f8df10dd29a816a12849937d1640aad5fd80a22305a02f221481552087090"
+    sha256 arm64_linux:       "198a39973808e34d3e1be12b4ce7672626fe270ce385e3a064f3c8b8bede5e03"
+    sha256 x86_64_linux:      "22ad6d13cde6dc7d568a7c56abc39a262e456a7aa099865eeaf7fc26c4051f4c"
   end
 
   depends_on "v8"
