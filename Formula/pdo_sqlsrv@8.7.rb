@@ -10,7 +10,7 @@ class PdoSqlsrvAT87 < AbstractPhpExtension
   homepage "https://github.com/Microsoft/msphpsql"
   url "https://pecl.php.net/get/pdo_sqlsrv-5.13.3.tgz"
   sha256 "198a7b37da0658d36a93d158a0ec179b137b3a4d241c90a6650ae9ee8f91ec4a"
-  revision 2
+  revision 3
   head "https://github.com/Microsoft/msphpsql.git", branch: "dev"
   license "MIT"
 
@@ -37,6 +37,21 @@ class PdoSqlsrvAT87 < AbstractPhpExtension
       s.gsub! "php_stream_wrapper_log_error(wrapper, options,",
               "php_stream_wrapper_log_warn(wrapper, context, options, InvalidParam,"
     end
+    # PHP 8.7 requires consistent designated initializers in C++.
+    inreplace "pdo_init.cpp", /STANDARD_MODULE_HEADER_EX,.*?STANDARD_MODULE_PROPERTIES_EX/m, <<~EOS
+      STANDARD_MODULE_HEADER_EX,
+      .deps = pdo_sqlsrv_depends,
+      .name = "pdo_sqlsrv",
+      .functions = pdo_sqlsrv_functions,
+      .module_startup_func = PHP_MINIT(pdo_sqlsrv),
+      .module_shutdown_func = PHP_MSHUTDOWN(pdo_sqlsrv),
+      .request_startup_func = PHP_RINIT(pdo_sqlsrv),
+      .request_shutdown_func = PHP_RSHUTDOWN(pdo_sqlsrv),
+      .info_func = PHP_MINFO(pdo_sqlsrv),
+      .version = VER_FILEVERSION_STR,
+      PHP_MODULE_GLOBALS(pdo_sqlsrv),
+      .build_id = ZEND_MODULE_BUILD_ID,
+    EOS
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, "--with-pdo_sqlsrv"
     system "make"
