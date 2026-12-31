@@ -11,7 +11,7 @@ class V8jsAT87 < AbstractPhpExtension
   url "https://github.com/phpv8/v8js/archive/8a39efa3cf3b275e402ddf3c4f6b611a5f69a499.tar.gz"
   version "2.1.2"
   sha256 "0a03e4b4ccb5755aaa0c9d65afb5906827395826641f2bad1c19291fce65ed2f"
-  revision 2
+  revision 3
   head "https://github.com/phpv8/v8js.git", branch: "php8"
   license "MIT"
 
@@ -35,9 +35,24 @@ class V8jsAT87 < AbstractPhpExtension
     ENV.append "LDFLAGS", "-lstdc++"
     inreplace "config.m4", "$PHP_LIBDIR", "libexec"
     inreplace "config.m4", "c++17", "c++20"
-    # Include child_init_func while keeping the C++20 module initializer positional.
-    inreplace "v8js_main.cc", "STANDARD_MODULE_PROPERTIES_EX",
-              "nullptr, 0, 0, nullptr, 0, ZEND_MODULE_BUILD_ID"
+    # PHP 8.7 requires consistent designated initializers in C++.
+    inreplace "v8js_main.cc", /STANDARD_MODULE_HEADER_EX,.*?STANDARD_MODULE_PROPERTIES_EX/m, <<~EOS
+      STANDARD_MODULE_HEADER,
+      .name = "v8js",
+      .functions = v8js_functions,
+      .module_startup_func = PHP_MINIT(v8js),
+      .module_shutdown_func = PHP_MSHUTDOWN(v8js),
+      .request_shutdown_func = PHP_RSHUTDOWN(v8js),
+      .info_func = PHP_MINFO(v8js),
+      .version = PHP_V8JS_VERSION,
+      // PHP zeroes registered globals before GINIT. NTS already constructed the C++ mutex and deque.
+      #ifdef ZTS
+      PHP_MODULE_GLOBALS(v8js),
+      .globals_ctor = PHP_GINIT(v8js),
+      .globals_dtor = PHP_GSHUTDOWN(v8js),
+      #endif
+      .build_id = ZEND_MODULE_BUILD_ID,
+    EOS
     inreplace "v8js_v8object_class.cc", "static int v8js_v8object_get" \
                                       , "static zend_result v8js_v8object_get"
     inreplace %w[
@@ -60,7 +75,10 @@ class V8jsAT87 < AbstractPhpExtension
     inreplace "v8js_object_export.cc",
               "v8::GenericNamedPropertyEnumeratorCallback",
               "v8::NamedPropertyEnumeratorCallback"
+    inreplace "v8js_methods.cc", "module_base(isolate, info.Data())",
+              "module_base(isolate, info.Data().As<v8::Value>())"
     inreplace "v8js_object_export.cc" do |s|
+      s.gsub! "info.Data()->IsExternal()", "info.Data()->IsValue() && info.Data().As<v8::Value>()->IsExternal()"
       s.gsub! "v8::External::New((isolate), mptr)",
               "v8::External::New((isolate), mptr, v8::kExternalPointerTypeTagDefault)"
       s.gsub! "v8::External::New((isolate), method_ptr)",
@@ -125,7 +143,7 @@ class V8jsAT87 < AbstractPhpExtension
               "str->Write(isolate, &c, 0, 1)",
               "str->WriteV2(isolate, 0, 1, &c)"
     inreplace "v8js_class.cc", "SetAlignedPointerInEmbedderData(1, c)",
-              "SetAlignedPointerInEmbedderData(1, c, v8::kEmbedderDataTypeTagDefault)"
+              "SetAlignedPointerInEmbedderDataV2(1, c, v8::kEmbedderDataTypeTagDefault)"
     inreplace "v8js_v8.h", "v8::PropertyCallbackInfo<void>", "v8::PropertyCallbackInfo<v8::Boolean>"
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
