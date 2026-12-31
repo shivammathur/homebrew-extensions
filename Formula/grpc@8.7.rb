@@ -10,6 +10,7 @@ class GrpcAT87 < AbstractPhpExtension
   homepage "https://github.com/grpc/grpc"
   url "https://pecl.php.net/get/grpc-1.86.1.tgz"
   sha256 "53f6c04acb54089b625086158cf388fd38320623c0aa131768e8668f6d2d063f"
+  revision 1
   head "https://github.com/grpc/grpc.git", branch: "master"
   license "Apache-2.0"
 
