@@ -10,6 +10,7 @@ class MaxminddbAT87 < AbstractPhpExtension
   homepage "https://github.com/maxmind/MaxMind-DB-Reader-php-ext"
   url "https://pecl.php.net/get/maxminddb-1.15.0.tgz"
   sha256 "49412f02d31d28861f56c05f043ed21a1e8c444b53ac47292da502a4d1fdaa2b"
+  revision 1
   head "https://github.com/maxmind/MaxMind-DB-Reader-php-ext.git", branch: "main"
   license "Apache-2.0"
 
