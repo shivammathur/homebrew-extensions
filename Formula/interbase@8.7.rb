@@ -21,6 +21,7 @@ class InterbaseAT87 < AbstractPhpExtension
   homepage "https://github.com/FirebirdSQL/php-firebird"
   url "https://github.com/FirebirdSQL/php-firebird/archive/refs/tags/v6.1.1.tar.gz"
   sha256 "e5c5ad44d997e8bfb8c983b487405c3f657f84f7c9cdf885ea050ffa9b59f777"
+  revision 1
   license "PHP-3.01"
 
   livecheck do
