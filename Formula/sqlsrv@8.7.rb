@@ -10,7 +10,7 @@ class SqlsrvAT87 < AbstractPhpExtension
   homepage "https://github.com/Microsoft/msphpsql"
   url "https://pecl.php.net/get/sqlsrv-5.13.3.tgz"
   sha256 "1c3092ca793bb67002ca022c412aacabb79a3297ee7005e3b7cc91b1e7166d22"
-  revision 2
+  revision 3
   head "https://github.com/Microsoft/msphpsql.git", branch: "dev"
   license "MIT"
 
@@ -44,6 +44,20 @@ class SqlsrvAT87 < AbstractPhpExtension
       s.gsub! "INI_INT( buffered_limit )", "zend_ini_long_literal(INI_PREFIX INI_BUFFERED_QUERY_LIMIT)"
       s.gsub! "INI_INT(set_locale_info)", "zend_ini_long_literal(INI_PREFIX INI_SET_LOCALE_INFO)"
     end
+    # PHP 8.7 requires consistent designated initializers in C++.
+    inreplace "init.cpp", /STANDARD_MODULE_HEADER,.*?STANDARD_MODULE_PROPERTIES_EX/m, <<~EOS
+      STANDARD_MODULE_HEADER,
+      .name = "sqlsrv",
+      .functions = sqlsrv_functions,
+      .module_startup_func = PHP_MINIT(sqlsrv),
+      .module_shutdown_func = PHP_MSHUTDOWN(sqlsrv),
+      .request_startup_func = PHP_RINIT(sqlsrv),
+      .request_shutdown_func = PHP_RSHUTDOWN(sqlsrv),
+      .info_func = PHP_MINFO(sqlsrv),
+      .version = VER_FILEVERSION_STR,
+      PHP_MODULE_GLOBALS(sqlsrv),
+      .build_id = ZEND_MODULE_BUILD_ID,
+    EOS
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig
     system "make"
