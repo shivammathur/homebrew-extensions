@@ -11,7 +11,7 @@ class GeosAT87 < AbstractPhpExtension
   url "https://gitea.osgeo.org/geos/php-geos/archive/e2acd11f404e8b2e589857d1e45dd0637383759f.tar.gz"
   sha256 "e1cf1a907f926c6caeea3b0ae8753d079cb17bff7b5d0b9e913b697234a8a661"
   version "1.0.0"
-  revision 4
+  revision 5
   head "https://gitea.osgeo.org/geos/php-geos.git", branch: "master"
   license all_of: ["LGPL-2.1-or-later", "MIT"]
 
