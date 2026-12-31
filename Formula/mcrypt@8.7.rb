@@ -21,11 +21,12 @@ class McryptAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "a1d4fb491cf19d30fd6db5dce788574ef3c17d90839ca703aedf46d7c139acbe"
-    sha256 cellar: :any, arm64_tahoe:       "4da133f3dbde4e912d287c2e79698fb2298e8f0287e26b287e4e1db8610f217c"
-    sha256 cellar: :any, arm64_sequoia:     "b3e35b1977827e9b31945f6ec4110cba8a3d3292f87ad521cc8a8b417188e86a"
-    sha256 cellar: :any, arm64_linux:       "7fcd2f67b23588e8b13f520cdd6173c7a284c5045af6fc0b6aafb1b19f9253fc"
-    sha256 cellar: :any, x86_64_linux:      "92347091fc5572457bc8a35d4a92128473d1632be2599057d6b32c806a3c6b4d"
+    manifest_sha256 "96f2d0cd40933819b6798e554fd747cc7f411dfbef77129463e5687b832c2f4e"
+    sha256 cellar: :any, arm64_golden_gate: "31689e2596d4ef01b5fe7bfa313210f9df3f9a2f4e5728904599e168be8ecb18"
+    sha256 cellar: :any, arm64_tahoe:       "c664064fec37243c78568f285cda9440bdd819fe0e5fe2d3f7f13d81e925fd52"
+    sha256 cellar: :any, arm64_sequoia:     "5333a93392ff38cb81992f8f10fc5721cf943c97f60648a7f0a861b7b705ac76"
+    sha256 cellar: :any, arm64_linux:       "53c04bb7861085520666e5b081235638964991fb5f7d9261803e648cefb41d05"
+    sha256 cellar: :any, x86_64_linux:      "709904c3314d5cc0ad63afe02d52a3f3fe9055eab6055378338068b2ba14b0d1"
   end
 
   depends_on "automake" => :build
