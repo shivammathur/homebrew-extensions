@@ -10,6 +10,7 @@ class Ssh2AT87 < AbstractPhpExtension
   homepage "https://github.com/php/pecl-networking-ssh2"
   url "https://pecl.php.net/get/ssh2-1.6.1.tgz"
   sha256 "2212d8266df54654b282ca681ee9b82f312a776e801b667b288d80f3541741ed"
+  revision 1
   head "https://github.com/php/pecl-networking-ssh2.git", branch: "master"
   license "PHP-3.01"
 
@@ -34,6 +35,7 @@ class Ssh2AT87 < AbstractPhpExtension
       --with-ssh2=shared,#{Utils::Path.formula_opt_prefix("libssh2")}
     ]
     Dir.chdir "ssh2-#{version}"
+    inreplace "ssh2.c", "FG(default_socket_timeout)", "PG(default_socket_timeout)"
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
     system "make"
