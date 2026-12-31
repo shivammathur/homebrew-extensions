@@ -10,7 +10,7 @@ class UuidAT87 < AbstractPhpExtension
   homepage "https://github.com/php/pecl-networking-uuid"
   url "https://pecl.php.net/get/uuid-1.3.0.tgz"
   sha256 "b7af055e2c409622f8c5e6242d1c526c00e011a93c39b10ca28040b908da3f37"
-  revision 2
+  revision 3
   head "https://github.com/php/pecl-networking-uuid.git", branch: "master"
   license "LGPL-2.1-only"
 
@@ -28,25 +28,11 @@ class UuidAT87 < AbstractPhpExtension
     sha256 cellar: :any, x86_64_linux:      "a40a5158888557de561cb0bd67d3de8f800c584d09f16a3e76739116723ee8ba"
   end
 
-  def uuid_dependency
-    if OS.linux?
-      "util-linux"
-    else
-      "e2fsprogs"
-    end
-  end
-
-  on_macos do
-    depends_on "e2fsprogs"
-  end
-
-  on_linux do
-    depends_on "util-linux"
-  end
+  depends_on "libuuid"
 
   def install
     args = %W[
-      --with-uuid=#{Utils::Path.formula_opt_prefix(uuid_dependency)}
+      --with-uuid=#{Utils::Path.formula_opt_prefix("libuuid")}
     ]
     Dir.chdir "uuid-#{version}"
     safe_phpize
