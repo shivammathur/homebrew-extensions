@@ -21,11 +21,12 @@ class Ssh2AT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "5012d203b3e9e6659bd0e503c85cc83615bd929bdd26c1f03c60e23cd0f46955"
-    sha256 cellar: :any, arm64_tahoe:       "94126e1d7fd057d041a0656616e820048a5ab6eaf2e48906eef9f17ebad0ea8b"
-    sha256 cellar: :any, arm64_sequoia:     "ab6c193768fe184aa5de360a5315cc23704defb5f5770c47c80be5afbb563d6c"
-    sha256 cellar: :any, arm64_linux:       "014e825d99a2c950168c43ec7e3ad87e6409ede9d86a92a0e9f0d3bb908c468e"
-    sha256 cellar: :any, x86_64_linux:      "fea4555434cc2b5dbcf4cb798e8b9434dc81025661ab32313167c0143860104c"
+    manifest_sha256 "82249334b8085b1165fd64ba803c4dc1c1cf4bace1efcc48907bd1194f63d903"
+    sha256 cellar: :any, arm64_golden_gate: "f18d8f3f75780898c4fdbcdda2aefbca2e339e4e2cc82c85fb2dfa7f3ef15d77"
+    sha256 cellar: :any, arm64_tahoe:       "2e827fdbd49d682645aea9da7248665860581fc94d9038955c52768c754d6354"
+    sha256 cellar: :any, arm64_sequoia:     "c61954635492660948398e0533ab2df0c8b64a4809cc702f62b027f594bef94a"
+    sha256 cellar: :any, arm64_linux:       "84b715ec1d7368671919ff4ed12b2c59da04c3ce6fa9fe8e4843fcee8c25a455"
+    sha256 cellar: :any, x86_64_linux:      "a238a53479419a4bb246cd6847ed49c362bd80bf74e33ffafae1e29fa51c93a2"
   end
 
   depends_on "libssh2"
