@@ -21,11 +21,12 @@ class UploadprogressAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "15bc6b62790709ed81f077e9f3ab1791f8b294a5adb12c7e12c16aa1c4187cf7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "39a8aadb0541ec8035f7edbb08d153a9e13511fb608a51d9660ad9c61ac395a0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "04cf511470a8fef703f3b6c581654ecd7f8be0c8a8172220387db365c7f76684"
-    sha256 cellar: :any,                 arm64_linux:       "14f0c7d1742cc67770376201fe43715e830b5b8fecdf1891061a2a1d01e31a8e"
-    sha256 cellar: :any,                 x86_64_linux:      "436df33281f470d28ec0c5ba9ffed5cd13db9d138b44988622577a0cd4811cf0"
+    manifest_sha256 "a2b293a113a3e1c8724d6c2a7bbd51b842edf21079a4e94d75c0ba4b5a8e5864"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3e1256d77d499b368ec424f3ce314b7fa059d6c5120e8c93939453af202a4aa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "acadc51243fba7f3b60676a438a4f93bc8d198f87368ebfe7637af040aac6a80"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f056c4bb1f99fd1115c8bb1e9df2a9e6152237963075f8a2bae7e663e3b90e3d"
+    sha256 cellar: :any,                 arm64_linux:       "ccfdb2b964373ff12b2081c019a7b949aab52f1e11a1b7ab18ca6c2fb4288b3b"
+    sha256 cellar: :any,                 x86_64_linux:      "b82d0c1b3e901d6209e7408177653447dae6a9971a879bd4e915391c0b299914"
   end
 
   def install
