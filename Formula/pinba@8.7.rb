@@ -16,11 +16,12 @@ class PinbaAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "783efb57a1b01b108ca1cd4b8ffadc2cee25f6ce4778dc929e0ad75158bf22a5"
-    sha256 cellar: :any, arm64_tahoe:       "14fd675a088e74178d650a2cb671476022083761f30c1681ebba3e25e8c71628"
-    sha256 cellar: :any, arm64_sequoia:     "a6e382031738650991325627a2b9f46b4d2f0aea3ff32fdf4e855ecb17cfd144"
-    sha256 cellar: :any, arm64_linux:       "a1275f90fc94acf08fa4bc578e645858ea291e6a108a7201ed48b1865952494e"
-    sha256 cellar: :any, x86_64_linux:      "ae785b148db02e6fc543827b55dbcc1678857e4a6db66673255b4840feae3d41"
+    manifest_sha256 "cdfaa3d573a2ff202faabc3f3f672ce3c0ed3a2c04d153706b71f4e4c8f8fcac"
+    sha256 cellar: :any, arm64_golden_gate: "3c3b01b87043289f986e61f681526b92b084b67b494b15124fe756c48c9dce84"
+    sha256 cellar: :any, arm64_tahoe:       "914c0cfcaeba0a97ce20f6f13c13d00869a15c84509c4dd2a7c5e9c9a34a8cd7"
+    sha256 cellar: :any, arm64_sequoia:     "2c4c241b13a113f1a0b63cb9917ce24fd56f7fc17df36a2edd5f918ce1914549"
+    sha256 cellar: :any, arm64_linux:       "2709e980af0da5bb85c1da2330960e5446b7caf3773caf9c46578cf44d6a03fe"
+    sha256 cellar: :any, x86_64_linux:      "4a5b0e9bde2a8a8b4e0b06feef3f9c9625d94eedec2434c5486962afc80fc176"
   end
 
   depends_on "protobuf-c"
