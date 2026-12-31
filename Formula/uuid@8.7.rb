@@ -21,11 +21,12 @@ class UuidAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "eeaba6c6cc9b94ad1eff896c9deaef5db81bbee29521da0c5a1f6e5973824bb7"
-    sha256 cellar: :any, arm64_tahoe:       "75d5d7465fe50f90918070018f5092ab68deb92fe5684d18ac6030cf63f846af"
-    sha256 cellar: :any, arm64_sequoia:     "920d7a8970d0faa2f683e6c1cd49eddbb2dadc81cef5a3ab0617c19610fbdeb7"
-    sha256 cellar: :any, arm64_linux:       "2d2f866307b92040cd197ba4d64bac607ed1d72c34f92877d44baf38572cfa94"
-    sha256 cellar: :any, x86_64_linux:      "a40a5158888557de561cb0bd67d3de8f800c584d09f16a3e76739116723ee8ba"
+    manifest_sha256 "b9ac1f9ddb92f073dc5ab9274ad41dcb1aeb2590f561d7b3622d32567249b753"
+    sha256 cellar: :any, arm64_golden_gate: "a6eb719555915360740a62ef17e7a9c3451e27e7ef1670405c1b61699d4372ff"
+    sha256 cellar: :any, arm64_tahoe:       "f80779a94436ea58b277f014e55c1baf72eeb1590dcaca07d6d9a3462222969c"
+    sha256 cellar: :any, arm64_sequoia:     "c06d9fcb8e5976ee6507ee7c8e7b467dc3e0d311b7a28b7ab328aa7cc01c5e33"
+    sha256 cellar: :any, arm64_linux:       "74561456e3647ef7e4c456485b81edd154cbfd50324fd49dfd963141f2f47ec0"
+    sha256 cellar: :any, x86_64_linux:      "56f147b39fa5f7affac85e5ca98cab0ebfbbbe10055279907fdc34f2d8d52ca7"
   end
 
   depends_on "libuuid"
