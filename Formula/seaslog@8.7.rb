@@ -21,11 +21,12 @@ class SeaslogAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a6cf006b1cb4dacad72ab925cd3bbb1d503943ea4f77235a35daf879d9d6733e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5e7977802451278576d87f02944a64c45ab78b5edfd4079e37546fa122cdcbf4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "696aa7850105e45b3e561a98e5f3ecfa15cd50671a64dbc2665580476a46d6e0"
-    sha256 cellar: :any,                 arm64_linux:       "84a2666a1fb2abce71576e36862e647464f90c06724d36f3c482a9115e6ad404"
-    sha256 cellar: :any,                 x86_64_linux:      "0aa7446e50705a5d7658cd4bcaf2a2e885f5640b240d88d1d5fa39e8971a8373"
+    manifest_sha256 "a0287be9e4c9be36b8d6a36e07f30d0a80b7f803190df4f6f563059941c49dfb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "666d67f325c07a23fb309f5c61b9c1626d9dc25f5fe7702c91f522ba494c3e05"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e7e9adcc747cec1417980921e824d9c0e7def7f9b3a045f393d8d9aa3d5ad7a0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "db78f5f749f820cf114de50c3f15fd4364b91c83290ee7253c21f97da626b87a"
+    sha256 cellar: :any,                 arm64_linux:       "63cb115318dcd748520ebb3f2752d2371928c12e98656354c9085cb5489e2215"
+    sha256 cellar: :any,                 x86_64_linux:      "1e3de5b43afee6c14ac51c5f1a39936b5ff365acf644894610077d141ea1b229"
   end
 
   def install
