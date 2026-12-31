@@ -21,11 +21,12 @@ class MaxminddbAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "63328604ecc31e7887350136bfa5b64bc397b3ba362e86652012a4283a5a3fe8"
-    sha256 cellar: :any, arm64_tahoe:       "2166c7a5fe6f3e278e6cbae23019b61ecbaa345dac369c28bda45de1acd91aea"
-    sha256 cellar: :any, arm64_sequoia:     "6e3f4fec2d69ab490293ef764c677115213c05dc3e739807cc5b5d870d1890de"
-    sha256 cellar: :any, arm64_linux:       "4a0f29399f9832013af6043269f81197bdafd93945852be8847b790ee224ec2f"
-    sha256 cellar: :any, x86_64_linux:      "1963b3eefc5aeda4034346d8bf13de8b9fec8ca912230484fc1ee795d3c5cec7"
+    manifest_sha256 "96e665b31eb609a798c07e950aed0292a457d3eae8d3aab3af09518b86c00d5f"
+    sha256 cellar: :any, arm64_golden_gate: "410b3cb45414b3612924d744b3cb880ddf8bf7230454e279c43acc728406bf7d"
+    sha256 cellar: :any, arm64_tahoe:       "0b3a3e1268a087f401240db5243df0c8a409982f7f044b3d225a427ead7c5805"
+    sha256 cellar: :any, arm64_sequoia:     "b0372b60e1f05e6c9f38a49b82f0f70ec25fcfa1ffe2d93bc010f7ecb0aa9c1c"
+    sha256 cellar: :any, arm64_linux:       "39d4d0e8aca6cfd26cfa3a50f3548c4db739aca372ea5fed7f7223b1d448d0ac"
+    sha256 cellar: :any, x86_64_linux:      "bd534dac3bad85e5cbd90eebed78bfe0119755ce11264c908b1dee0514f427cb"
   end
 
   depends_on "libmaxminddb"
