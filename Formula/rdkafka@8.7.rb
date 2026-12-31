@@ -21,11 +21,12 @@ class RdkafkaAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "761b7023619fad286e62894c9607414f885b0e54b94e020339f2604526329c31"
-    sha256 cellar: :any, arm64_tahoe:       "42de42c9758d97df19a1df89a96498acb8b5a24278bebb171598e4a0c069b9d8"
-    sha256 cellar: :any, arm64_sequoia:     "dc3fd23b8a5dce474d715bb49ff8b2b8e4f3ca876d1198514bdcc2cd861ce2ec"
-    sha256 cellar: :any, arm64_linux:       "88f13c3c1b420d4a1dbb83aa89198afbed7f72d9a260ec7368dba1237b9a9032"
-    sha256 cellar: :any, x86_64_linux:      "033e91f967131aaea1ec1c9efbab9836a386509d487f70555d6852d8fa1a1e76"
+    manifest_sha256 "f53f2fcf7169001f847ab637a5f6e328e5dd2c127cffdb1c0cc1df1732e52858"
+    sha256 cellar: :any, arm64_golden_gate: "38d06f9773d8742d42ede48d29e3ac05b88642014e248abbd4be449cdf18d408"
+    sha256 cellar: :any, arm64_tahoe:       "8b6bded4e40cfe45797534956268f7b2a4c11006fc28c5ad9bfa85128c0e3ce7"
+    sha256 cellar: :any, arm64_sequoia:     "f24a906c86b8d80c5e8c34b1bd82a7045b03ebcf39eae08f0e35ec9600937720"
+    sha256 cellar: :any, arm64_linux:       "c5f2b91c7403d404c953db0f8b063439fc319b824be2249b7cb840922c040dbf"
+    sha256 cellar: :any, x86_64_linux:      "69ff854fa9c3b5e31517e654aa5b610728afd4a717966b27be1906320c1844d7"
   end
 
   depends_on "librdkafka"
