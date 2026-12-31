@@ -21,11 +21,12 @@ class GearmanAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "b9f773f142dee811d72ef12688132dd35d8d29a6bf8051dd7a0d1bb3032a43c3"
-    sha256 cellar: :any, arm64_tahoe:       "e637ba416107e12852c6e1adc331c0088606d87abaa161cc7e73d1deea9f3bed"
-    sha256 cellar: :any, arm64_sequoia:     "acdcd969567046ad010207e04c74ce35821891408422bb673fc47997d3039739"
-    sha256 cellar: :any, arm64_linux:       "3cc05c8737370a1fa1f099b239765d495a59ac526ab1769bea4116f8142e8d4c"
-    sha256 cellar: :any, x86_64_linux:      "3a1822019fabe0d9ed392e823795aa800a434a831cd6064230b8921595c3a82a"
+    manifest_sha256 "8de7bae14559768bfba532fb1b8006ac266b725f2dedfebb137e00e34aadd92b"
+    sha256 cellar: :any, arm64_golden_gate: "ed32f5166acdf5feb132ff5f85bc3f7422498f1efd460b95920b4968fa655307"
+    sha256 cellar: :any, arm64_tahoe:       "a090ade385fc7166f92a9eba2e16c8a8740277772263021efb6fc6599465a3dc"
+    sha256 cellar: :any, arm64_sequoia:     "44ec7d14853c71fe619ada07b0632b1d3e87711990cf8a6d290524caa7cad901"
+    sha256 cellar: :any, arm64_linux:       "a124416ba0e1d0164f9b144b6459c361c2aa0ece521676c4d5435efb44b43a89"
+    sha256 cellar: :any, x86_64_linux:      "85856cd4a34043085b0ac3a1b3c7bc6aa2cc23aaf1e0378fcf11490897ac90c3"
   end
 
   depends_on "gearman"
