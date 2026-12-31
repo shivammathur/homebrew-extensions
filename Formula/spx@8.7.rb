@@ -20,11 +20,12 @@ class SpxAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 arm64_golden_gate: "497c74cbd9e503d2072aca91a9695c3dd02fc2933f7d7a14ebfd5951fad149a5"
-    sha256 arm64_tahoe:       "2ae13a8e928ff4926fc5ddba96156dbb772bac72c6d36a283d285aacd8551bcb"
-    sha256 arm64_sequoia:     "05aeeaf86d693b6dfd9e3abb5cc638e224dacd055217888b4baffea76937b66b"
-    sha256 arm64_linux:       "ecde4216315bc04d8fe383a9ae011c5e019e630b24ab9ea49a33e7b17e43ca6d"
-    sha256 x86_64_linux:      "aad60a7ff77ef926de41452ff84cab6ca2e60d9b813829188bd2fa2f72227e83"
+    manifest_sha256 "3ea3bc6cf00b92bb85c5b481497fde8e63f42eec4fed4e9a707604e8f203df99"
+    sha256 arm64_golden_gate: "cd0c161d40e52bb83049defac014c736600652cb4f0d0ea4c62897dc5d7cdaf9"
+    sha256 arm64_tahoe:       "a8ab83f5adea0e6fcb2be53cf8d4a631edb45c4a9a3c7cc4ea071d7607cfea68"
+    sha256 arm64_sequoia:     "3eec26c5b36bf5b7ace1a39a646e834d730179971ed863fa09824c405d34e41f"
+    sha256 arm64_linux:       "1e4235aa5c99b39b1c625c28142bfa04479a8d4011f4fa299c83dafc39092d7c"
+    sha256 x86_64_linux:      "ccc10ed0d55f28bbbc967f19feec5d5446803913e5ce8816d64cc0ded044a198"
   end
 
   depends_on "zlib"
