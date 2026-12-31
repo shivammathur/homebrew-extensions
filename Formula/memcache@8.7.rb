@@ -21,11 +21,12 @@ class MemcacheAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "1a2fd4c4c74c50172d70ba25649144fc159686d51ac4e8f200ab2becd21869dc"
-    sha256 cellar: :any, arm64_tahoe:       "ed58e555a3c9f279b646d1896453d9eb2d168946d5740503e9eda0706aa75900"
-    sha256 cellar: :any, arm64_sequoia:     "2f49f35092a7fdfc54af5802a0a025370eb267a1541d418fc4ef50d3271e55a8"
-    sha256 cellar: :any, arm64_linux:       "37b245933e889a91a79839ae129166fb87e3304cf69271428ac463e091958061"
-    sha256 cellar: :any, x86_64_linux:      "451dd50fb83ec029841612607b1239ea06a6674597d88616c91945df27daf161"
+    manifest_sha256 "dada55d84a50abebb73eff0056b5d63d897c78fea692c3cbd5710f99a6326f47"
+    sha256 cellar: :any, arm64_golden_gate: "f7c158dacc7bcc106f84a9bb0fe64748e613ec41e16648187fab1b98193db123"
+    sha256 cellar: :any, arm64_tahoe:       "822ebf9ccb94a6e765a68ee581a0324a4fb622044a5b257c3d8559e07c9b6cbf"
+    sha256 cellar: :any, arm64_sequoia:     "6b9ad9570193a1a25ae77f6735fd51ed3acb480ba9822f535faa64aa33c1dfdd"
+    sha256 cellar: :any, arm64_linux:       "6fab5bad92df23c531a54cbdcee758fc67f6149a398be7bd4192c8ece88d1083"
+    sha256 cellar: :any, x86_64_linux:      "7a57f6e86142f76d63bf3cf89c1b40936662e71fd9234f1cb48d1423ff635e5e"
   end
 
   depends_on "zlib"
