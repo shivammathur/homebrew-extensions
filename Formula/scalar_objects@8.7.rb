@@ -11,7 +11,7 @@ class ScalarObjectsAT87 < AbstractPhpExtension
   url "https://github.com/nikic/scalar_objects/archive/302be84dad9f95ea439ab5163e61a31fc190eb88.tar.gz"
   sha256 "f460b0f34d3e487f12b38323fa7a312330ca5a799f9df69c34e7e4bd535f834a"
   version "86dbcc0c939732faac93e3c5ea233205df142bf0"
-  revision 2
+  revision 3
   head "https://github.com/nikic/scalar_objects.git", branch: "master"
   license "MIT"
 
