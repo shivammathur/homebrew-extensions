@@ -21,11 +21,12 @@ class PdoSqlsrvAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "b3e26f1a0c6e6cb2a13e411fb81a7a622145be3fe4ae5c189e68cf259c0c4c4a"
-    sha256 cellar: :any, arm64_tahoe:       "7ddc6b5aff82292afb6d380613893e81625c1f1a226c7fc4aa53b602c1be3343"
-    sha256 cellar: :any, arm64_sequoia:     "0e7c8c11e1b3c49f95ab6068c8812e3e01f793c07f0db12dac56982defd9f695"
-    sha256 cellar: :any, arm64_linux:       "0f9079358ff36a13a6cd84c5bc3017edfa1b608afd429d7327346f388b51f50f"
-    sha256 cellar: :any, x86_64_linux:      "9d88566b44abae66c17d5a928b050182c5222ed0849509dd1cac27478220efcb"
+    manifest_sha256 "955f7eea1164dfa658fdf2bdccffd4d2b69584c2effdac953f1e307895d28b80"
+    sha256 cellar: :any, arm64_golden_gate: "2dde9e6bb1ab4365d3d19a2d483f93fd9deb0852a4b89af8fa1353f18085f115"
+    sha256 cellar: :any, arm64_tahoe:       "1fc896908c179b21bad634fc03bf20e15340954ffaf882875a7e28ff5a8336f3"
+    sha256 cellar: :any, arm64_sequoia:     "b62701f48349118ddd22ee71f67c69452ec2770743106539cae886b6c1b86ef2"
+    sha256 cellar: :any, arm64_linux:       "aa1410e21b3e557b4381baf8c619eebd40df36f2e3c73d71d2731972ab6ab3de"
+    sha256 cellar: :any, x86_64_linux:      "6cee8500bc061a5cf35049e59d47d9cdffb2f311e18c31dccde324b1d094f16c"
   end
 
   depends_on "unixodbc"
