@@ -21,11 +21,12 @@ class GmagickAT87 < AbstractPhpExtension
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    sha256 cellar: :any, arm64_golden_gate: "97abadb42b6e72cb1435a5041b73c38f22404441ec7b35e626b00692744861e3"
-    sha256 cellar: :any, arm64_tahoe:       "9ca0d6c76c9c063b8628ce3b6cc54eb9c8e46ba5a42f64c1db43272128f4e207"
-    sha256 cellar: :any, arm64_sequoia:     "5f9510fddb42f09f71fed1b2ee0a8718e02e29e880239a718fe1533f2618af0c"
-    sha256 cellar: :any, arm64_linux:       "f004b00ca5346891562cb63193271259eff88364782e94e7b789101026aa6d13"
-    sha256 cellar: :any, x86_64_linux:      "1705ede24e7b0a991e16f6ab7b4d2f59f4b1ee449aae1e149999ef1da74dfcee"
+    manifest_sha256 "a2f1274340f6e4ff51bd4d9a54c7e058c41c7d3ab2592d85c0d86a458be992c1"
+    sha256 cellar: :any, arm64_golden_gate: "c705edbf68ce9f30e8ed72b7952f59e24ac0de87819fb617468703de73b8d626"
+    sha256 cellar: :any, arm64_tahoe:       "aa13df3a80b6be08903037c5ef885ffe6aa89bf894dc708921e043e987c51bda"
+    sha256 cellar: :any, arm64_sequoia:     "acfd06e7ceec7be392ba7b5de44fdf29d0fe59ef0a63d810beb2aca560c2b3c6"
+    sha256 cellar: :any, arm64_linux:       "9674a8027ea0d6c90cb9cc21f549bfe36af1c83d1d3d6c4e0451b012dba856ae"
+    sha256 cellar: :any, x86_64_linux:      "bcd4a360356e7584d897dbd415fc763fc89b6341d990ef1f2803df7a3567a1e9"
   end
 
   conflicts_with "imagick@8.7",
