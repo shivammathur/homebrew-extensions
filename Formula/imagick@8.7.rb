@@ -41,12 +41,7 @@ because: "both provide PHP image processing extensions and should not be loaded 
     args = %W[
       --with-imagick=#{Utils::Path.formula_opt_prefix("imagemagick")}
     ]
-    ENV.append "CFLAGS", "-Wno-implicit-function-declaration"
     Dir.chdir "imagick-#{version}"
-    inreplace "imagick.c", "ext/standard/php_smart_string.h", "Zend/zend_smart_string.h"
-    inreplace "imagick.c", "zend_exception_get_default(TSRMLS_C)", "zend_ce_exception"
-    inreplace %w[imagick.c imagick_helpers.c], "zval_dtor", "zval_ptr_dtor_nogc"
-    inreplace %w[imagick.c php_imagick_defs.h], "XtOffsetOf", "offsetof"
     safe_phpize
     system "./configure", "--prefix=#{prefix}", phpconfig, *args
     system "make"
