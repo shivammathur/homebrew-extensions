@@ -8,9 +8,8 @@ class ImagickAT80 < AbstractPhpExtension
   init
   desc "Imagick PHP extension"
   homepage "https://github.com/Imagick/imagick"
-  url "https://pecl.php.net/get/imagick-3.8.1.tgz"
-  sha256 "3a3587c0a524c17d0dad9673a160b90cd776e836838474e173b549ed864352ee"
-  revision 3
+  url "https://pecl.php.net/get/imagick-3.8.2.tgz"
+  sha256 "412005dea370480cbe0ac66b616331d29cbed015f7304bdc1259f6774d9d9948"
   head "https://github.com/Imagick/imagick.git", branch: "master"
   license "PHP-3.01"
 
