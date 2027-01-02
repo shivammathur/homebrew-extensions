@@ -23,12 +23,12 @@ because: "both provide PHP image processing extensions and should not be loaded 
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/extensions"
-    manifest_sha256 "01c47b601346eba8497a1e751f7cc086fb28cd233eadc637c350f6bbdb646ace"
-    sha256 cellar: :any, arm64_golden_gate: "2e1bbdde6b8a970c3750d0130eb395a5a3c0bf19c3a7a212202f46753868630e"
-    sha256 cellar: :any, arm64_tahoe:       "41d29c2f28a0d3005f5e533433dedde73ed1430e0c29442a50b7483ffb18999c"
-    sha256 cellar: :any, arm64_sequoia:     "76ba94905f70d2376277b3f81efcfc0b4aa8ab565cf4ba67d42581a71dc0a336"
-    sha256 cellar: :any, arm64_linux:       "895b1aa62c811ccbebbf4dc2e1421a6b90ed79ac0284008d34189f239d5d5436"
-    sha256 cellar: :any, x86_64_linux:      "915d0785afe482ab869aedd8cf0d69ff0f485138fadda93e9ea1ca42a1ce61c1"
+    manifest_sha256 "5aa452bf1de29d1a6688faa2dab12c219fadbdf2294bfafebc84b33b38e43489"
+    sha256 cellar: :any, arm64_golden_gate: "455d53ef255c22121ec89d96eed8717e07edd298e0f672feb2bd5d091d45fdcf"
+    sha256 cellar: :any, arm64_tahoe:       "4bc25a056ff7863f0e06a54e554fcf7558268cf9186a0e5af7909bdda697d7d2"
+    sha256 cellar: :any, arm64_sequoia:     "b2ce69216fa34c42b103408fc2053eb28f3fb48757bb7e6baee2bc6689a9ad69"
+    sha256 cellar: :any, arm64_linux:       "d0d35bc64c444e0dc8714657043af2b989be1313332cd32ced2b94827f898a30"
+    sha256 cellar: :any, x86_64_linux:      "57b0df4d0d49c5a9023f1d009dfc32e489dab3330657653392f7d4a614a66704"
   end
 
   depends_on "imagemagick"
